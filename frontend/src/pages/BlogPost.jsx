@@ -1,4 +1,5 @@
-import { useParams, Link, Navigate } from "react-router-dom";
+import { useParams, Navigate } from "react-router-dom";
+import Link from "../components/AppLink";
 import { ArrowRight, Film } from "lucide-react";
 import PageBreadcrumb from "../components/PageBreadcrumb";
 import CTABand from "../components/CTABand";
@@ -44,6 +45,7 @@ export default function BlogPost() {
         title={post.meta.title}
         description={post.meta.description}
         path={path}
+        image={post.img}
         breadcrumbs={breadcrumbs}
         schemas={[articleSchema({ headline: post.title, path, image: post.img, date: post.date }), faqSchema(post.faqs)]}
       />

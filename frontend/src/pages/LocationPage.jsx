@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import Link from "../components/AppLink";
 import { Star, MapPin, ArrowRight } from "lucide-react";
 import PageBreadcrumb from "../components/PageBreadcrumb";
 import CTABand from "../components/CTABand";

@@ -1,5 +1,10 @@
+import { IMAGES } from "./site";
+
 // SEO helpers: canonical site URL + JSON-LD structured data builders.
 export const SITE_URL = "https://ytwc.in";
+
+// Fallback social-share image for pages that don't provide their own (Open Graph requires one).
+export const DEFAULT_OG_IMAGE = IMAGES.heroHome;
 
 // The prerender build writes every route as `route/index.html` (and the sitemap
 // lists trailing-slash URLs to match), so every canonical/schema URL built from a
@@ -56,7 +61,10 @@ export const serviceSchema = ({ name, serviceType, path }) => ({
   "@type": "Service",
   name,
   serviceType: serviceType || name,
-  provider: { "@type": "ProfessionalService", name: "YTWC Pvt Ltd", url: SITE_URL },
+  // Plain Organization, not a LocalBusiness subtype — LocalBusiness/ProfessionalService here
+  // requires an `address` to pass rich-results validation, which this nested reference doesn't carry
+  // (the full address is already declared once, sitewide, via ORG_SCHEMA).
+  provider: { "@type": "Organization", name: "YTWC Pvt Ltd", url: SITE_URL },
   areaServed: AREA_SERVED,
   url: `${SITE_URL}${withSlash(path)}`,
 });

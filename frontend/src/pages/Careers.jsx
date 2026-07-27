@@ -2,7 +2,7 @@ import { useState } from "react";
 import axios from "axios";
 import { MapPin, Clock, Sparkles } from "lucide-react";
 import { toast, Toaster } from "sonner";
-import { Link } from "react-router-dom";
+import Link from "../components/AppLink";
 import PageBreadcrumb from "../components/PageBreadcrumb";
 import Seo from "../components/Seo";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../components/ui/select";

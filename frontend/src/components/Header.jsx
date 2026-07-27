@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom";
+import Link from "./AppLink";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { NAV, COMPANY, MENU_SERVICES } from "../data/site";
 import { GetQuoteButton } from "./CTAButtons";
