@@ -43,7 +43,7 @@ export default function PrivacyPolicy() {
     <>
       <Seo
         title="Privacy Policy | YTWC"
-        description="How YTWC Pvt Ltd collects, uses and protects your information across our website and services."
+        description="Privacy Policy for YTWC Pvt Ltd — how we collect, use, store and protect your personal information when you visit ytwc.in or use our services."
         path="/privacy-policy"
         breadcrumbs={breadcrumbs}
       />

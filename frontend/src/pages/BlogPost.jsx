@@ -44,6 +44,7 @@ export default function BlogPost() {
         title={post.meta.title}
         description={post.meta.description}
         path={path}
+        image={post.img}
         breadcrumbs={breadcrumbs}
         schemas={[articleSchema({ headline: post.title, path, image: post.img, date: post.date }), faqSchema(post.faqs)]}
       />
