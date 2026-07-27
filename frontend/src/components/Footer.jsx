@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import Link from "./AppLink";
 import { Instagram, Linkedin, Youtube, Facebook, MapPin, Phone, Mail, ExternalLink } from "lucide-react";
 import { COMPANY } from "../data/site";
 

@@ -1,5 +1,5 @@
 import { ExternalLink, ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
+import Link from "../components/AppLink";
 import PageBreadcrumb from "../components/PageBreadcrumb";
 import CTABand from "../components/CTABand";
 import Seo from "../components/Seo";

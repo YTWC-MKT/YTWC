@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import Link from "./AppLink";
 import { MessageCircle } from "lucide-react";
 import { whatsappLink } from "../data/site";
 

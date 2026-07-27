@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import Link from "../components/AppLink";
 import { Play, ArrowRight } from "lucide-react";
 import { CTAPair } from "../components/CTAButtons";
 import CTABand from "../components/CTABand";

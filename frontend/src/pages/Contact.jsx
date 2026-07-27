@@ -2,7 +2,7 @@ import { useState } from "react";
 import axios from "axios";
 import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
 import { toast, Toaster } from "sonner";
-import { Link } from "react-router-dom";
+import Link from "../components/AppLink";
 import PageBreadcrumb from "../components/PageBreadcrumb";
 import FaqAccordion from "../components/FaqAccordion";
 import Seo from "../components/Seo";
