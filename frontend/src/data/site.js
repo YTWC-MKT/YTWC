@@ -44,6 +44,16 @@ export const MENU_SERVICES = {
       { label: "Drone & Aerial Photography", to: "/services/drone-photography-videography" },
     ],
   },
+  live: {
+    hub: { label: "Live Streaming Services", to: "/live-streaming-services" },
+    items: [
+      { label: "YouTube Live Streaming", to: "/services/youtube-live-streaming" },
+      { label: "Corporate Event Live Streaming", to: "/services/corporate-event-live-streaming" },
+      { label: "Multi-Camera Live Production", to: "/services/multi-camera-live-production" },
+      { label: "Wedding Live Streaming", to: "/services/wedding-live-streaming" },
+      { label: "Religious, College & Sports Live", to: "/services/religious-college-sports-live-streaming" },
+    ],
+  },
   marketing: {
     hub: { label: "Marketing Services", to: "/marketing-services" },
     items: [

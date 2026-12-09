@@ -22,7 +22,7 @@ export default function Header() {
     setServicesOpen(false);
   }, [location.pathname]);
 
-  const groups = [MENU_SERVICES.production, MENU_SERVICES.marketing];
+  const groups = [MENU_SERVICES.production, MENU_SERVICES.live, MENU_SERVICES.marketing];
 
   return (
     <header
@@ -53,7 +53,7 @@ export default function Header() {
                     <ChevronDown className="w-3.5 h-3.5" />
                   </Link>
                   <div className="absolute left-1/2 -translate-x-1/2 top-full pt-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                    <div className="w-[560px] bg-[#111111] border border-white/10 p-6 grid grid-cols-2 gap-6">
+                    <div className="w-[860px] bg-[#111111] border border-white/10 p-6 grid grid-cols-3 gap-6">
                       {groups.map((g) => (
                         <div key={g.hub.to}>
                           <Link to={g.hub.to} data-testid={`nav-hub-${g.hub.to.split("/").pop()}`} className="block text-xs uppercase tracking-[0.2em] text-gold mb-3 hover:underline">

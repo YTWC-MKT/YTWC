@@ -1,4 +1,5 @@
 import { IMAGES } from "./site";
+import { LIVE_HUB } from "./liveServices";
 
 // Hub pages: /video-production-services and /marketing-services
 export const HUBS = {
@@ -59,4 +60,6 @@ export const HUBS = {
     ],
     relatedHub: { title: "Video Production Services", to: "/video-production-services" },
   },
+
+  "live-streaming-services": LIVE_HUB,
 };

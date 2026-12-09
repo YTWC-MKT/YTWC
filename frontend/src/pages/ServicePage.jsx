@@ -9,6 +9,7 @@ import { CTAPair } from "../components/CTAButtons";
 import Icon from "../components/Icon";
 import { SERVICE_PAGES } from "../data/services";
 import { SERVICES, PORTFOLIO, MARKETING_SLUGS } from "../data/site";
+import { LIVE_SLUGS } from "../data/liveServices";
 import { serviceSchema, faqSchema } from "../data/seo";
 
 export default function ServicePage() {
@@ -22,8 +23,11 @@ export default function ServicePage() {
 
   const work = PORTFOLIO.slice(0, 3);
   const isMarketing = MARKETING_SLUGS.includes(slug);
+  const isLive = LIVE_SLUGS.includes(slug);
   const hub = isMarketing
     ? { label: "Marketing Services", to: "/marketing-services" }
+    : isLive
+    ? { label: "Live Streaming Services", to: "/live-streaming-services" }
     : { label: "Video Production Services", to: "/video-production-services" };
   const path = `/services/${slug}`;
 
@@ -51,7 +55,7 @@ export default function ServicePage() {
       <section className="py-16 md:py-24" data-testid="service-hero">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="text-xs uppercase tracking-[0.3em] text-gold mb-6">{isMarketing ? "Marketing Service" : "Production Service"}</p>
+            <p className="text-xs uppercase tracking-[0.3em] text-gold mb-6">{isMarketing ? "Marketing Service" : isLive ? "Live Streaming" : "Production Service"}</p>
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-white">{data.h1}</h1>
             <p className="mt-6 text-lg text-white/70 leading-relaxed">{data.subline}</p>
             {data.badge && (

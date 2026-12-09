@@ -1,4 +1,5 @@
 import { IMAGES } from "./site";
+import { LIVE_PAGES } from "./liveServices";
 
 // Full content for every service page. ServicePage.jsx renders from here.
 export const SERVICE_PAGES = {
@@ -578,4 +579,6 @@ export const SERVICE_PAGES = {
     ],
     relatedLine: false,
   },
+
+  ...LIVE_PAGES,
 };

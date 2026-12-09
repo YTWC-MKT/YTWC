@@ -27,6 +27,7 @@ function App() {
 
           {/* Hubs */}
           <Route path="/video-production-services" element={<HubPage hubKey="video-production-services" />} />
+          <Route path="/live-streaming-services" element={<HubPage hubKey="live-streaming-services" />} />
           <Route path="/marketing-services" element={<HubPage hubKey="marketing-services" />} />
           <Route path="/services" element={<Navigate to="/video-production-services" replace />} />
           <Route path="/services/:slug" element={<ServicePage />} />
