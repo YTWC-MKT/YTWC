@@ -105,7 +105,7 @@ export default function Footer() {
             <p className="mt-4 text-sm text-white/50">
               Our Brands:{" "}
               <a href="https://elegantphotostudio.in" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-gold inline-flex items-center gap-1">Elegant Photo Studio <ExternalLink className="w-3 h-3" /></a>{" | "}
-              <a href="https://photostudios.in" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-gold inline-flex items-center gap-1">ShutterDeck <ExternalLink className="w-3 h-3" /></a>
+              <a href="https://www.photostudios.in" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-gold inline-flex items-center gap-1">ShutterDeck <ExternalLink className="w-3 h-3" /></a>
             </p>
           </div>
         </div>

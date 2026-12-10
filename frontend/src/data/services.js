@@ -174,7 +174,7 @@ export const SERVICE_PAGES = {
     subline: "E-commerce shoots, catalogue photography, lifestyle product images and studio product films that make your products sell — shot in our controlled Gurgaon studio for brands across Delhi NCR.",
     heroAlt: "product photography setup with studio lighting in Gurgaon",
     serviceType: "Product Photography and Videography",
-    meta: { title: "Product Photography Gurgaon | YTWC", description: "Product photography & videography in Gurgaon — e-commerce, catalogue, lifestyle and studio product films for Delhi NCR brands." },
+    meta: { title: "Product Photography & Product Shoot Gurgaon | YTWC", description: "Product photography and product shoots in Gurgaon: e-commerce, catalogue, lifestyle and studio product films for Delhi NCR brands. Get a quote." },
     included: [
       { icon: "ShoppingBag", title: "E-commerce Shoots", desc: "Marketplace-ready packshots on clean white backgrounds." },
       { icon: "BookOpen", title: "Catalogue Photography", desc: "Consistent, high-volume imagery for catalogues and listings." },
@@ -194,6 +194,7 @@ export const SERVICE_PAGES = {
     ],
     pricing: "Product shoot packages start from ₹XX,XXX — custom quote in 24 hours.",
     faqs: [
+      { q: "What is a product shoot and what does it include?", a: "A product shoot is a studio session to photograph (and optionally film) your products. It usually covers packshots, detail and lifestyle shots, retouching and marketplace-ready exports." },
       { q: "Do you shoot for e-commerce marketplaces?", a: "Yes. We deliver marketplace-compliant packshots and listings imagery for Amazon, Flipkart and your own D2C store." },
       { q: "Can you do both photos and video in one shoot?", a: "Yes — we capture stills and product video together to save time and cost." },
       { q: "Do you offer lifestyle product shots?", a: "We do styled, in-context lifestyle imagery in addition to clean studio packshots." },
@@ -277,7 +278,7 @@ export const SERVICE_PAGES = {
       title: "Shoot at ShutterDeck Studio",
       body: "Prefer a fully-equipped studio environment? Our sister brand ShutterDeck offers a premium rental photo/video studio in Gurgaon — ideal for founder portrait sessions.",
       label: "Visit ShutterDeck",
-      href: "https://photostudios.in",
+      href: "https://www.photostudios.in",
     },
     faqs: [
       { q: "What do I get from a founder portfolio shoot?", a: "A curated, retouched gallery of executive portraits plus optional short-form video — ready for LinkedIn, press and your website." },
@@ -296,11 +297,11 @@ export const SERVICE_PAGES = {
 
   "training-explainer-videos": {
     hero: IMAGES.heroService,
-    h1: "Training, Explainer & L&D Video Production in Delhi NCR",
+    h1: "Explainer Video Production, Training & L&D Videos in Delhi NCR",
     subline: "Clear, engaging training videos, explainer animations and learning-and-development content that help teams across Gurgaon and Delhi NCR learn faster and retain more.",
     heroAlt: "training and explainer video production setup in Delhi NCR",
     serviceType: "Training and Explainer Video Production",
-    meta: { title: "Training & Explainer Video Production Delhi NCR | YTWC", description: "Training, explainer and L&D video production in Delhi NCR. Onboarding, SOP, safety and product explainer videos from concept to delivery." },
+    meta: { title: "Explainer Video Production & Training Videos Delhi NCR | YTWC", description: "Explainer video production and training videos in Delhi NCR: onboarding, SOP, safety and product explainers from concept to delivery. Get a quote." },
     included: [
       { icon: "GraduationCap", title: "L&D & Onboarding", desc: "Structured modules for onboarding and skill-building." },
       { icon: "FileText", title: "SOP & Process Videos", desc: "Step-by-step videos that standardise how work is done." },
@@ -320,6 +321,7 @@ export const SERVICE_PAGES = {
     ],
     pricing: "Training video packages start from ₹XX,XXX — custom quote in 24 hours.",
     faqs: [
+      { q: "What is an explainer video?", a: "A short video that explains a product, process or idea in plain language, in animation, live-action or screen capture, for customers or your own teams." },
       { q: "Do you make animated explainers or live-action?", a: "Both. We choose the format — live-action, screen capture or animation — based on your learning objective." },
       { q: "Can you produce multilingual training videos?", a: "Yes. We offer multilingual voiceover and subtitles for teams across regions." },
       { q: "Will the videos work on our LMS?", a: "Yes — we deliver in formats and specs compatible with common learning platforms." },
@@ -462,11 +464,11 @@ export const SERVICE_PAGES = {
 
   "digital-marketing": {
     hero: IMAGES.heroHome,
-    h1: "Digital Marketing Agency in Gurgaon, Delhi NCR",
+    h1: "Digital Marketing Agency & Company in Gurgaon (Gurugram), Delhi NCR",
     subline: "Performance advertising on Meta and Google, SEO and lead generation that drive measurable ROI for businesses across Gurgaon and Delhi NCR.",
     heroAlt: "digital marketing team reviewing campaign performance in Gurgaon",
     serviceType: "Digital Marketing",
-    meta: { title: "Digital Marketing Agency Gurgaon | YTWC", description: "Digital marketing agency in Gurgaon, Delhi NCR — Meta & Google performance ads, SEO and lead generation with measurable ROI." },
+    meta: { title: "Digital Marketing Agency Gurgaon | Performance & SEO | YTWC", description: "Digital marketing agency in Gurgaon (Gurugram): Meta and Google performance marketing, SEO and lead generation with measurable ROI. Get a quote." },
     included: [
       { icon: "Target", title: "Meta & Google Ads", desc: "Performance campaigns built around clear ROAS goals." },
       { icon: "Search", title: "SEO", desc: "Technical, on-page and local SEO to grow organic traffic." },
@@ -490,6 +492,8 @@ export const SERVICE_PAGES = {
       { q: "Do you do SEO as well?", a: "Yes — technical, on-page and local SEO to grow organic visibility across Delhi NCR." },
       { q: "How do you measure ROI?", a: "We set up proper tracking and attribution and report on leads, cost-per-lead and ROAS." },
       { q: "Do you also create the ad creative?", a: "Yes. As a production house we produce the video and creative that powers the campaigns." },
+      { q: "Are you a digital marketing company in Gurugram?", a: "Yes. We are a production house and marketing agency based in Sector 77, Gurugram, serving Gurgaon, Delhi, Noida and the wider NCR." },
+      { q: "Do you offer performance marketing?", a: "Yes. We run paid campaigns on Meta and Google aimed at leads and sales, with tracking so you can see cost per lead and ROAS." },
       { q: "What's the typical budget?", a: "It varies by goal and market. Share your objectives for a custom quote within 24 hours." },
     ],
     related: [
@@ -542,11 +546,11 @@ export const SERVICE_PAGES = {
 
   "branding-design": {
     hero: IMAGES.corporateOffice,
-    h1: "Branding & Design Services in Gurgaon",
+    h1: "Branding Agency in Gurgaon: Logo, Brand Identity & Design",
     subline: "Brand identity, logo and visual systems, and marketing collateral design for businesses in Gurgaon and across Delhi NCR — a coherent brand across every touchpoint.",
     heroAlt: "branding and design studio work for a Gurgaon company",
     serviceType: "Branding and Design",
-    meta: { title: "Branding & Design Services Gurgaon | YTWC", description: "Branding & design services in Gurgaon — logo design, visual identity systems and marketing collateral for Delhi NCR businesses." },
+    meta: { title: "Branding Agency Gurgaon | Logo & Brand Identity | YTWC", description: "Branding agency in Gurgaon: logo design, brand identity systems and marketing collateral for Delhi NCR businesses. Get a custom quote in 24 hours." },
     included: [
       { icon: "PenTool", title: "Logo & Identity", desc: "Distinctive logos and complete identity systems." },
       { icon: "Palette", title: "Visual Systems", desc: "Colour, type and design rules that scale." },
@@ -566,6 +570,7 @@ export const SERVICE_PAGES = {
     ],
     pricing: "Branding projects start from ₹XX,XXX — custom quote in 24 hours.",
     faqs: [
+      { q: "Are you a branding agency in Gurgaon?", a: "Yes. We are based in Sector 77, Gurugram and handle logo design, brand identity and collateral for businesses across Delhi NCR." },
       { q: "Do you design logos and full identities?", a: "Yes — from logo design to complete visual identity systems and guidelines." },
       { q: "Can you refresh our existing brand?", a: "Yes. We modernise brands while preserving the equity you've built." },
       { q: "Do you design marketing collateral?", a: "We design decks, brochures, social templates, packaging and print-ready collateral." },
@@ -576,6 +581,48 @@ export const SERVICE_PAGES = {
       { title: "Digital Marketing", slug: "digital-marketing" },
       { title: "Content Creation", slug: "content-creation" },
       { title: "Social Media Management", slug: "social-media-management" },
+    ],
+    relatedLine: false,
+  },
+
+  "video-editing-services": {
+    hero: IMAGES.heroService,
+    h1: "Video Editing Services in Gurgaon, Delhi NCR & Across India",
+    subline: "Professional video editing for corporate films, YouTube channels, reels, ads and events: story-first cuts, colour grading, subtitles and platform-ready exports from our in-house editors.",
+    heroAlt: "video editor working on a timeline in a Gurgaon edit suite",
+    serviceType: "Video Editing Services",
+    meta: { title: "Video Editing Services India | Video Editing Agency | YTWC", description: "Professional video editing services from a Gurgaon video editing agency: corporate, YouTube, reels and event edits with colour grading and subtitles." },
+    included: [
+      { icon: "Scissors", title: "Corporate & Brand Video Editing", desc: "Company films, interviews and brand videos cut to a clear story." },
+      { icon: "Youtube", title: "YouTube Video Editing", desc: "Cuts, pacing, captions and thumbnails-ready exports for channels." },
+      { icon: "Film", title: "Reels & Short-Form Edits", desc: "Vertical edits with captions, built for Instagram, Shorts and LinkedIn." },
+      { icon: "Palette", title: "Colour Grading", desc: "Consistent, cinematic colour across every shot." },
+      { icon: "Mic", title: "Voiceover & Subtitles", desc: "Voiceover, subtitles and multilingual captions." },
+      { icon: "MonitorPlay", title: "Delivery in All Formats", desc: "Exports for web, social, events and broadcast." },
+    ],
+    process: ["Share Footage", "Edit Plan", "First Cut", "Revisions", "Final Delivery"],
+    workTitle: "Recent Edits",
+    whyTitle: "Why Brands Choose YTWC for Video Editing",
+    why: [
+      "In-house editors who also shoot, so edits start from an understanding of how the footage was made.",
+      "Works on footage we shoot or footage you send us.",
+      "Fast turnarounds and same-day highlight edits for events.",
+      "One partner for shooting, editing and marketing.",
+    ],
+    pricing: "Video editing is quoted by length, format and number of videos. Share your footage details for a custom quote in 24 hours.",
+    faqs: [
+      { q: "Do you edit footage we shot ourselves?", a: "Yes. You can send us your own footage and we will edit it, or we can shoot and edit it together." },
+      { q: "Do you offer video editing for YouTube channels?", a: "Yes. We edit regular channel videos, intros and cut-downs with captions, and can set up a monthly batch." },
+      { q: "Can you edit reels and short-form videos?", a: "Yes. We deliver vertical edits with captions in the formats Instagram, YouTube Shorts and LinkedIn need." },
+      { q: "Do you provide colour grading, subtitles and voiceover?", a: "Yes. Colour grading, subtitles and voiceover are part of our editing service." },
+      { q: "Can you edit wedding videos?", a: "Wedding and personal event films are handled by our sister brand Elegant Photos (elegantphotostudio.in)." },
+      { q: "How long does video editing take?", a: "It depends on the length, number of videos and revisions. Share your brief and we will give a timeline with your quote." },
+      { q: "How much do video editing services cost?", a: "Pricing depends on length, format and the number of videos. Share your details for a custom quote within 24 hours." },
+    ],
+    related: [
+      { title: "Corporate Film Production", slug: "corporate-film-production" },
+      { title: "Content Creation", slug: "content-creation" },
+      { title: "Training & Explainer Videos", slug: "training-explainer-videos" },
     ],
     relatedLine: false,
   },

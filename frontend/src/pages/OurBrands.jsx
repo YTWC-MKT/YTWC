@@ -10,7 +10,7 @@ const brands = [
     desc: "The flagship brand — a full-service production house and creative agency in Sector 77, Gurugram, delivering corporate films, industrial and drone shoots, photography and full-stack marketing for businesses across Delhi NCR." },
   { name: "Elegant Photo Studio", tag: "Weddings & Events", img: IMAGES.corporateOffice, external: true, href: "https://elegantphotostudio.in",
     desc: "Our weddings and events brand, capturing life's biggest moments with the same craft and equipment that powers our commercial work — from intimate ceremonies to grand celebrations across the region." },
-  { name: "ShutterDeck", tag: "Rental Photo/Video Studio", img: IMAGES.camera, external: true, href: "https://photostudios.in",
+  { name: "ShutterDeck", tag: "Rental Photo/Video Studio", img: IMAGES.camera, external: true, href: "https://www.photostudios.in",
     desc: "A premium rental photo and video studio in Gurgaon — lighting, backdrops, cyclorama and edit suites available on demand for creators, brands and photographers who need a professional space." },
 ];
 

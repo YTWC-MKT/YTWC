@@ -24,6 +24,7 @@ export const HUBS = {
       { slug: "training-explainer-videos", title: "Training & Explainer Videos", desc: "L&D, SOP, safety and explainer video production." },
       { slug: "real-estate-photography-videography", title: "Real Estate Photography & Video", desc: "Walkthroughs, township films and architecture shoots." },
       { slug: "drone-photography-videography", title: "Drone & Aerial Photography", desc: "Certified, compliant aerial cinematography across NCR." },
+      { slug: "video-editing-services", title: "Video Editing Services", desc: "Corporate, YouTube, reels and event editing with colour grading and subtitles." },
     ],
     faqs: [
       { q: "What video production services does YTWC offer?", a: "Corporate films, ad films & TVCs, industrial shoots, corporate and product photography, event coverage, founder portfolios, training videos, real estate shoots and drone cinematography." },

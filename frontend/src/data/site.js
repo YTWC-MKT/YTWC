@@ -42,6 +42,7 @@ export const MENU_SERVICES = {
       { label: "Training & Explainer Videos", to: "/services/training-explainer-videos" },
       { label: "Real Estate Photography & Video", to: "/services/real-estate-photography-videography" },
       { label: "Drone & Aerial Photography", to: "/services/drone-photography-videography" },
+      { label: "Video Editing Services", to: "/services/video-editing-services" },
     ],
   },
   live: {
