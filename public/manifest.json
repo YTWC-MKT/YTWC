@@ -1,0 +1,15 @@
+{
+  "short_name": "YTWC",
+  "name": "YTWC - Production House & Creative Agency in Gurgaon",
+  "icons": [
+    {
+      "src": "logo-white.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#0A0A0A"
+}
