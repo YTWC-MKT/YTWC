@@ -170,17 +170,17 @@ export const SERVICE_PAGES = {
 
   "product-photography": {
     hero: IMAGES.camera,
-    h1: "Product Photography & Videography in Gurgaon",
-    subline: "E-commerce shoots, catalogue photography, lifestyle product images and studio product films that make your products sell — shot in our controlled Gurgaon studio for brands across Delhi NCR.",
+    h1: "Product & Jewellery Photography and Videography in Gurgaon",
+    subline: "Product shoots of every kind, including jewellery: e-commerce, catalogue and lifestyle photography and studio product films that make your products sell, shot in our controlled Gurgaon studio for brands across Delhi NCR.",
     heroAlt: "product photography setup with studio lighting in Gurgaon",
     serviceType: "Product Photography and Videography",
-    meta: { title: "Product Photography & Product Shoot Gurgaon | YTWC", description: "Product photography and product shoots in Gurgaon: e-commerce, catalogue, lifestyle and studio product films for Delhi NCR brands. Get a quote." },
+    meta: { title: "Product & Jewellery Photography Gurgaon | YTWC", description: "Product photography, product shoots and jewellery photoshoots in Gurgaon: e-commerce, catalogue, lifestyle and studio films for Delhi NCR brands." },
     included: [
       { icon: "ShoppingBag", title: "E-commerce Shoots", desc: "Marketplace-ready packshots on clean white backgrounds." },
       { icon: "BookOpen", title: "Catalogue Photography", desc: "Consistent, high-volume imagery for catalogues and listings." },
       { icon: "Sparkles", title: "Lifestyle Product Shoots", desc: "Styled, in-context imagery that tells a product story." },
       { icon: "Video", title: "Studio Product Films", desc: "360° spins, demos and short product videos." },
-      { icon: "Sun", title: "Controlled Lighting", desc: "Precise studio lighting for accurate colour and detail." },
+      { icon: "Gem", title: "Jewellery Photography", desc: "Close-up, controlled-lighting shots that bring out the detail and shine of jewellery." },
       { icon: "Wand2", title: "Retouch & Clipping", desc: "Retouching, background clipping and format exports." },
     ],
     process: ["Brief", "Style", "Shoot", "Retouch", "Deliver"],
@@ -189,11 +189,14 @@ export const SERVICE_PAGES = {
     why: [
       "Dedicated studio in Sector 77 for controlled, repeatable results.",
       "High-volume catalogue capability with consistent output.",
+      "Jewellery and all kinds of products, with precise studio lighting for accurate colour and detail.",
       "Both stills and product video from a single session.",
       "Marketplace-compliant exports for Amazon, Flipkart and D2C sites.",
     ],
     pricing: "Product shoot packages start from ₹XX,XXX — custom quote in 24 hours.",
     faqs: [
+      { q: "Do you do jewellery photography?", a: "Yes. We shoot jewellery in our Gurgaon studio with controlled lighting, for catalogues, e-commerce listings and campaigns, in stills and short videos." },
+      { q: "Which kinds of products do you shoot?", a: "We shoot all kinds of products, from jewellery and accessories to consumer goods and industrial items. Share your product list for a quote." },
       { q: "What is a product shoot and what does it include?", a: "A product shoot is a studio session to photograph (and optionally film) your products. It usually covers packshots, detail and lifestyle shots, retouching and marketplace-ready exports." },
       { q: "Do you shoot for e-commerce marketplaces?", a: "Yes. We deliver marketplace-compliant packshots and listings imagery for Amazon, Flipkart and your own D2C store." },
       { q: "Can you do both photos and video in one shoot?", a: "Yes — we capture stills and product video together to save time and cost." },

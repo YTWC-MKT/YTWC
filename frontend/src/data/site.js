@@ -36,7 +36,7 @@ export const MENU_SERVICES = {
       { label: "Ad Film & TVC Production", to: "/services/ad-film-production" },
       { label: "Industrial & Factory Shoots", to: "/services/industrial-photography-videography" },
       { label: "Corporate Photography", to: "/services/corporate-photography" },
-      { label: "Product Photography & Video", to: "/services/product-photography" },
+      { label: "Product & Jewellery Photography", to: "/services/product-photography" },
       { label: "Corporate Event Coverage", to: "/services/corporate-event-photography-videography" },
       { label: "Founder & CEO Portfolio Shoot", to: "/services/founder-director-portfolio-shoot" },
       { label: "Training & Explainer Videos", to: "/services/training-explainer-videos" },
