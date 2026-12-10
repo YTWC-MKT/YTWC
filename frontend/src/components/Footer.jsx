@@ -31,7 +31,8 @@ const companyLinks = [
 const moreLinks = [
   { label: "Video Production Services", to: "/video-production-services" },
   { label: "Live Streaming Services", to: "/live-streaming-services" },
-  { label: "YouTube Live Streaming", to: "/services/youtube-live-streaming" },
+  { label: "Wedding Live Streaming", to: "/services/wedding-live-streaming" },
+  { label: "Corporate Webcasting", to: "/services/corporate-event-live-streaming" },
   { label: "Marketing Services", to: "/marketing-services" },
   { label: "Gurgaon", to: "/video-production-company-gurgaon" },
   { label: "Delhi NCR", to: "/video-production-company-delhi-ncr" },

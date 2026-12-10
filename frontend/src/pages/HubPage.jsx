@@ -54,6 +54,18 @@ export default function HubPage({ hubKey }) {
         </div>
       </section>
 
+      {hub.sections && hub.sections.map((sec, i) => (
+        <section key={sec.id} id={sec.id} className={`py-16 md:py-20 ${i % 2 ? "bg-[#111111] border-y border-white/10" : ""}`} data-testid={`hub-section-${sec.id}`}>
+          <div className="max-w-4xl mx-auto px-6 md:px-12">
+            <h2 className="font-serif text-3xl sm:text-4xl text-white mb-6">{sec.title}</h2>
+            <p className="text-white/70 text-lg leading-relaxed mb-6">{sec.body}</p>
+            <ul className="space-y-2 text-white/70">
+              {sec.bullets.map((b) => (<li key={b} className="flex gap-3"><span className="text-gold">—</span>{b}</li>))}
+            </ul>
+          </div>
+        </section>
+      ))}
+
       {hub.areas && (
         <section className="py-16 md:py-24 bg-[#111111] border-y border-white/10" data-testid="hub-areas">
           <div className="max-w-4xl mx-auto px-6 md:px-12">

@@ -47,11 +47,10 @@ export const MENU_SERVICES = {
   live: {
     hub: { label: "Live Streaming Services", to: "/live-streaming-services" },
     items: [
-      { label: "YouTube Live Streaming", to: "/services/youtube-live-streaming" },
-      { label: "Corporate Event Live Streaming", to: "/services/corporate-event-live-streaming" },
-      { label: "Multi-Camera Live Production", to: "/services/multi-camera-live-production" },
+      { label: "Corporate Live Streaming & Webcasting", to: "/services/corporate-event-live-streaming" },
       { label: "Wedding Live Streaming", to: "/services/wedding-live-streaming" },
-      { label: "Religious, College & Sports Live", to: "/services/religious-college-sports-live-streaming" },
+      { label: "YouTube Live Streaming", to: "/live-streaming-services#youtube-live-streaming" },
+      { label: "Multi-Camera Live Production", to: "/live-streaming-services#multi-camera-live-production" },
     ],
   },
   marketing: {
