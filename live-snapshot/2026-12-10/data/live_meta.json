@@ -1,0 +1,278 @@
+{
+ "about": {
+  "title": "About YTWC Pvt Ltd | Production House in Gurgaon",
+  "desc": "About YTWC Pvt Ltd \u2014 a registered production house & marketing agency in Sector 77, Gurugram, serving Delhi NCR. Brands: Elegant Photo Studio & ShutterDeck.",
+  "h1": "About YTWC Pvt Ltd",
+  "pricing": ""
+ },
+ "blog": {
+  "title": "Production & Marketing Insights | YTWC Blog",
+  "desc": "Guides on corporate video, ad films, drone shoots and marketing across Gurgaon and Delhi NCR \u2014 from the YTWC production team.",
+  "h1": "Production & Marketing Insights",
+  "pricing": ""
+ },
+ "blog__choosing-production-house-delhi-ncr": {
+  "title": "Choosing a Production House in Delhi NCR | YTWC",
+  "desc": "12 questions to ask before hiring a production house in Delhi NCR \u2014 studio, crew, gear, turnaround and deliverables. A practical checklist.",
+  "h1": "Choosing a Production House in Delhi NCR: 12 Questions to Ask",
+  "pricing": ""
+ },
+ "blog__corporate-film-vs-ad-film-vs-brand-film": {
+  "title": "Corporate vs Ad vs Brand Film \u2014 Which? | YTWC",
+  "desc": "Corporate film vs ad film vs brand film explained \u2014 what each format does and which your company in Delhi NCR actually needs.",
+  "h1": "Corporate Film vs Ad Film vs Brand Film \u2014 What Does Your Company Need?",
+  "pricing": ""
+ },
+ "blog__corporate-video-production-cost-gurgaon-2026": {
+  "title": "Corporate Video Cost in Gurgaon 2026 | Price Guide | YTWC",
+  "desc": "What corporate video production costs in Gurgaon & Delhi NCR in 2026 \u2014 starting prices, what drives the quote, what is included and how to get an exact estimate.",
+  "h1": "How Much Does Corporate Video Production Cost in Gurgaon? (2026 Guide)",
+  "pricing": ""
+ },
+ "blog__drone-shoot-permissions-gurgaon-delhi-ncr": {
+  "title": "Drone Permissions in Gurgaon & Delhi NCR | YTWC",
+  "desc": "Green, yellow and red drone zones explained for Gurgaon, Delhi and Noida \u2014 how commercial drone shoot permissions work in Delhi NCR.",
+  "h1": "Drone Shoot Permissions in Gurgaon & Delhi NCR \u2014 Green, Yellow & Red Zones Explained",
+  "pricing": ""
+ },
+ "blog__founder-personal-branding-photoshoot-guide": {
+  "title": "Founder Personal Branding Photoshoot Guide | YTWC",
+  "desc": "The complete guide to a founder personal branding photoshoot in Gurgaon & Delhi NCR \u2014 planning, looks, LinkedIn content and what to expect.",
+  "h1": "Founder Personal Branding Photoshoot \u2014 The Complete Guide",
+  "pricing": ""
+ },
+ "blog__prepare-factory-industrial-shoot": {
+  "title": "Factory Video Shoot Checklist: Manesar, Faridabad, Gurgaon | YTWC",
+  "desc": "A practical checklist to prepare your factory in Manesar, Faridabad or Gurgaon for a video shoot \u2014 access, safety, shot list, downtime and drone permissions.",
+  "h1": "How to Prepare Your Factory for an Industrial Shoot: Manesar, Faridabad & Gurgaon Checklist",
+  "pricing": ""
+ },
+ "blog__tvc-vs-digital-ad-film-cost-timeline-delhi-ncr": {
+  "title": "TVC vs Digital Ad Film: Cost & Timeline Delhi NCR | YTWC",
+  "desc": "TVC vs digital ad film explained for Delhi NCR brands \u2014 differences, starting costs (from \u20b91,50,000), production timeline and which to choose.",
+  "h1": "TVC vs Digital Ad Film: Cost and Timeline in Delhi NCR",
+  "pricing": ""
+ },
+ "careers": {
+  "title": "Careers at YTWC | Production & Marketing Jobs Gurgaon",
+  "desc": "Join YTWC \u2014 a production house and marketing agency in Gurgaon. Open roles for video editors, cameramen, camera assistants, social media managers, performance marketers and office assistants in Gurgaon.",
+  "h1": "Careers at YTWC",
+  "pricing": ""
+ },
+ "contact": {
+  "title": "Contact YTWC | Video Production in Gurgaon, Delhi NCR",
+  "desc": "Contact YTWC in Sector 77, Gurugram for corporate video, photography, drone and marketing across Delhi NCR. Call +91 99904 33338 or get a quote in 24 hours.",
+  "h1": "Contact YTWC",
+  "pricing": ""
+ },
+ "faq": {
+  "title": "Frequently Asked Questions | YTWC",
+  "desc": "Answers about YTWC's video production, photography, drone and marketing services across Gurgaon and Delhi NCR \u2014 pricing, locations, process and more.",
+  "h1": "Frequently Asked Questions",
+  "pricing": ""
+ },
+ "home": {
+  "title": "YTWC Production House, Gurgaon | Video & Creative Agency",
+  "desc": "YTWC is a corporate video production house & marketing agency in Gurgaon, Delhi NCR \u2014 films, photography, drone and marketing with our own studio.",
+  "h1": "Production House & Creative Agency in Gurgaon, Delhi NCR",
+  "pricing": ""
+ },
+ "industrial-shoot-faridabad-manesar": {
+  "title": "Industrial & Factory Shoots Faridabad & Manesar | YTWC",
+  "desc": "Industrial & factory shoots in Faridabad and Manesar \u2014 plant walkthroughs, machinery videos, safety-compliant crews and compliant drone aerials.",
+  "h1": "Industrial & Factory Shoots in Faridabad & Manesar",
+  "pricing": ""
+ },
+ "industries__healthcare-education": {
+  "title": "Video for Healthcare & Education | YTWC",
+  "desc": "Video production for hospitals, clinics, schools and colleges in Delhi NCR \u2014 campus films, patient & student stories and awareness content.",
+  "h1": "Video Production for Healthcare & Education Institutions",
+  "pricing": ""
+ },
+ "industries__manufacturing": {
+  "title": "Video for Manufacturers & Factories | YTWC",
+  "desc": "Video production & photography for manufacturers and factories in Gurgaon, Faridabad, Manesar \u2014 capability films, process videos and training content.",
+  "h1": "Video Production & Photography for Manufacturers & Factories",
+  "pricing": ""
+ },
+ "industries__real-estate": {
+  "title": "Video for Real Estate Developers | YTWC",
+  "desc": "Real estate video & photo production in Delhi NCR \u2014 project walkthroughs, township films, architecture photography and compliant drone aerials.",
+  "h1": "Video & Photo Production for Real Estate Developers",
+  "pricing": ""
+ },
+ "industries__startups-d2c": {
+  "title": "Production & Marketing for Startups & D2C | YTWC",
+  "desc": "Production & marketing for startups and D2C brands in Delhi NCR \u2014 founder films, product videos, performance content and social media.",
+  "h1": "Production & Marketing for Startups and D2C Brands",
+  "pricing": ""
+ },
+ "marketing-services": {
+  "title": "Marketing & Advertising Services in Gurgaon | YTWC",
+  "desc": "Marketing agency in Gurgaon, Delhi NCR \u2014 social media management, digital marketing, content creation and branding, powered by in-house production.",
+  "h1": "Marketing & Advertising Services in Gurgaon",
+  "pricing": ""
+ },
+ "our-brands": {
+  "title": "Our Brands & Studios | YTWC",
+  "desc": "The YTWC group of brands \u2014 YTWC Pvt Ltd (B2B production & marketing), Elegant Photo Studio (weddings) and ShutterDeck (rental studio) in Gurgaon.",
+  "h1": "Our Brands & Studios",
+  "pricing": ""
+ },
+ "portfolio": {
+  "title": "Our Work | Video & Photo Portfolio | YTWC",
+  "desc": "Explore YTWC's portfolio \u2014 corporate films, ad films, industrial shoots, photography and drone work from across Gurgaon and Delhi NCR.",
+  "h1": "Our Work",
+  "pricing": ""
+ },
+ "pricing": {
+  "title": "Pricing & Packages | YTWC",
+  "desc": "Pricing and packages for video production, photography, drone and marketing in Gurgaon & Delhi NCR. Custom, itemised quotes within 24 hours.",
+  "h1": "Pricing & Packages",
+  "pricing": ""
+ },
+ "privacy-policy": {
+  "title": "Privacy Policy | YTWC",
+  "desc": "How YTWC Pvt Ltd collects, uses and protects your information across our website and services.",
+  "h1": "Privacy Policy",
+  "pricing": ""
+ },
+ "services__ad-film-production": {
+  "title": "Ad Film Agency in Gurgaon | TVC & Ad Film Makers | YTWC",
+  "desc": "Ad film agency in Gurgaon and Delhi NCR \u2014 ad film makers for TVCs, digital ads and product commercials, from concept to delivery in-house. Get a quote.",
+  "h1": "Ad Film Agency in Gurgaon \u2014 TVC & Digital Ad Film Production",
+  "pricing": "Ad film & TVC packages start from \u20b91,50,000 \u2014 custom quote in 24 hours."
+ },
+ "services__branding-design": {
+  "title": "Branding & Design Services Gurgaon | YTWC",
+  "desc": "Branding & design services in Gurgaon \u2014 logo design, visual identity systems and marketing collateral for Delhi NCR businesses.",
+  "h1": "Branding & Design Services in Gurgaon",
+  "pricing": "Branding projects are custom-quoted by scope \u2014 get a tailored quote within 24 hours."
+ },
+ "services__content-creation": {
+  "title": "Content Creation Services Delhi NCR | YTWC",
+  "desc": "Content creation in Delhi NCR \u2014 reels, UGC and brand content produced in-house for Gurgaon and NCR brands. Consistent, high-performing content.",
+  "h1": "Content Creation Services \u2014 Reels, UGC & Brand Content in Delhi NCR",
+  "pricing": "Content packages start from \u20b935,000/month \u2014 custom quote in 24 hours."
+ },
+ "services__corporate-event-photography-videography": {
+  "title": "Corporate Event Videography in Gurgaon | YTWC",
+  "desc": "Corporate event videography and photography in Gurgaon and Delhi NCR \u2014 conferences, townhalls, launches and award nights. Same-day highlights available.",
+  "h1": "Corporate Event Videography & Photography in Gurgaon & Delhi NCR",
+  "pricing": "Event coverage packages are custom-quoted by duration and crew \u2014 get a tailored quote within 24 hours."
+ },
+ "services__corporate-film-production": {
+  "title": "Corporate Video Production Company in Gurgaon | YTWC",
+  "desc": "Corporate video production company in Gurgaon \u2014 company profile and brand films by in-house corporate film makers at our Sector 77 studio. Quote in 24 hours.",
+  "h1": "Corporate Video Production Company in Gurgaon & Delhi NCR",
+  "pricing": "Corporate film packages start from \u20b925,000 (up to \u20b950,000 depending on scope) \u2014 custom quote in 24 hours."
+ },
+ "services__corporate-photography": {
+  "title": "Corporate Photographer & Professional Headshots in Gurgaon | YTWC",
+  "desc": "Corporate photographer in Gurgaon for professional headshots, LinkedIn photos, team photoshoots and office photography across Delhi NCR. Packages from \u20b915,000 per day.",
+  "h1": "Corporate Photographer in Gurgaon \u2014 Professional Headshots, Team & Office Shoots",
+  "pricing": "Corporate photography packages start from \u20b915,000/day \u2014 custom quote in 24 hours."
+ },
+ "services__digital-marketing": {
+  "title": "Digital Marketing Agency Gurgaon | YTWC",
+  "desc": "Digital marketing agency in Gurgaon, Delhi NCR \u2014 Meta & Google performance ads, SEO and lead generation with measurable ROI.",
+  "h1": "Digital Marketing Agency in Gurgaon, Delhi NCR",
+  "pricing": "Digital marketing retainers start from \u20b935,000/month \u2014 custom quote in 24 hours."
+ },
+ "services__drone-photography-videography": {
+  "title": "Drone Photography & Videography in Gurgaon | YTWC",
+  "desc": "Drone photography and videography in Gurgaon, Delhi NCR \u2014 certified pilots and compliant operations for factories, real estate and events. Studio in Sector 77.",
+  "h1": "Drone Photography & Videography in Gurgaon, Delhi NCR \u2014 Trained & Certified Pilots",
+  "pricing": "Drone shoot packages start from \u20b915,000/shoot \u2014 custom quote in 24 hours."
+ },
+ "services__founder-director-portfolio-shoot": {
+  "title": "Founder Photoshoot in Gurgaon | CEO Portfolio Shoot | YTWC",
+  "desc": "Founder photoshoot in Gurgaon, Delhi NCR \u2014 CEO portfolio shoots, executive portraits and LinkedIn personal branding content.",
+  "h1": "Founder Photoshoot in Gurgaon \u2014 CEO Portfolio & Personal Branding, Delhi NCR",
+  "pricing": "Personal branding shoots are custom-quoted by looks and deliverables \u2014 get a tailored quote within 24 hours."
+ },
+ "services__industrial-photography-videography": {
+  "title": "Factory Video Shoot & Industrial Photography Gurgaon | YTWC",
+  "desc": "Factory video shoot and industrial photography in Gurgaon, Faridabad and Manesar \u2014 plant walkthroughs, machinery shoots and safety-compliant crews.",
+  "h1": "Factory Video Shoot & Industrial Photography in Gurgaon, Faridabad & Manesar",
+  "pricing": "Industrial shoot packages start from \u20b930,000/day \u2014 custom quote in 24 hours."
+ },
+ "services__product-photography": {
+  "title": "Product & E-commerce Photography Gurgaon | Product Photoshoot | YTWC",
+  "desc": "Product photography and e-commerce photoshoots in Gurgaon: white-background packshots, lifestyle shots and product videos for Amazon, Flipkart and D2C brands across Delhi NCR.",
+  "h1": "Product & E-commerce Photography in Gurgaon \u2014 Packshots, Photoshoots & Video",
+  "pricing": "Product shoot packages are custom-quoted by SKU count and deliverables \u2014 get a tailored quote within 24 hours."
+ },
+ "services__real-estate-photography-videography": {
+  "title": "Real Estate Video Production in Gurgaon | YTWC",
+  "desc": "Real estate video production in Gurgaon and Delhi NCR \u2014 project walkthroughs, township films, architecture photography and drone aerials.",
+  "h1": "Real Estate Video Production & Photography in Gurgaon & Delhi NCR",
+  "pricing": "Real estate shoot packages are custom-quoted by project size \u2014 get a tailored quote within 24 hours."
+ },
+ "services__social-media-management": {
+  "title": "Social Media Marketing Agency in Gurgaon | SMM Services | YTWC",
+  "desc": "Social media marketing agency in Gurgaon and Delhi NCR: social media management, content calendars, in-house reels production and community management. Retainers from \u20b935,000/month.",
+  "h1": "Social Media Marketing Agency in Gurgaon & Delhi NCR",
+  "pricing": "Social media retainers start from \u20b935,000/month \u2014 custom quote in 24 hours."
+ },
+ "services__training-explainer-videos": {
+  "title": "Explainer Video Company in Gurgaon & Delhi NCR | Training Videos | YTWC",
+  "desc": "Explainer video company in Gurgaon and Delhi NCR: product and process explainer videos, training and L&D videos, onboarding and safety videos, from concept to delivery.",
+  "h1": "Explainer Video Company in Gurgaon \u2014 Training, Explainer & L&D Videos",
+  "pricing": "Training video packages are custom-quoted by length and format \u2014 get a tailored quote within 24 hours."
+ },
+ "services__tvc-production": {
+  "title": "TVC Production House in Delhi NCR | TVC Ad Shoot | YTWC",
+  "desc": "TVC production house in Delhi NCR \u2014 TV commercial and TVC ad shoot services from concept to broadcast-ready delivery. In-house crew in Gurgaon. Get a quote.",
+  "h1": "TVC Production House in Delhi NCR \u2014 TV Commercials & Ad Shoots",
+  "pricing": "TVC and ad film packages start from \u20b91,50,000 \u2014 custom quote in 24 hours."
+ },
+ "services__video-editing-services": {
+  "title": "Video Editing Services in Gurgaon | Video Editing Agency | YTWC",
+  "desc": "Video editing services in Gurgaon and Delhi NCR: corporate video, ad, reels and YouTube editing, colour grading, motion graphics and subtitles. Send your footage for a quote in 24 hours.",
+  "h1": "Video Editing Services in Gurgaon \u2014 Video Editing Agency for Brands & Creators",
+  "pricing": "Video editing projects are custom-quoted by video length, number of videos and complexity \u2014 get a tailored quote within 24 hours."
+ },
+ "terms-and-conditions": {
+  "title": "Terms & Conditions | YTWC",
+  "desc": "Terms and conditions for using the YTWC Pvt Ltd website and engaging our production and marketing services.",
+  "h1": "Terms & Conditions",
+  "pricing": ""
+ },
+ "video-production-company-delhi-ncr": {
+  "title": "Video Production Company in Delhi NCR | YTWC",
+  "desc": "Video production company serving all of Delhi NCR \u2014 Gurgaon, Delhi, Noida, Faridabad, Manesar. Films, photography and drone from one studio.",
+  "h1": "Video Production Company in Delhi NCR",
+  "pricing": ""
+ },
+ "video-production-company-delhi": {
+  "title": "Video Production Company in Delhi | YTWC",
+  "desc": "Video production company in Delhi \u2014 corporate films, photography and content across Connaught Place, Nehru Place, South Delhi and Okhla.",
+  "h1": "Video Production Company in Delhi",
+  "pricing": ""
+ },
+ "video-production-company-gurgaon": {
+  "title": "Video Production Company in Gurgaon | YTWC",
+  "desc": "Video production company in Gurgaon with an in-house studio in Sector 77. Corporate films, photography and drone across Gurgaon & Delhi NCR.",
+  "h1": "Video Production Company in Gurgaon",
+  "pricing": ""
+ },
+ "video-production-company-noida": {
+  "title": "Video Production Company in Noida | YTWC",
+  "desc": "Video production company in Noida & Greater Noida \u2014 corporate films, photography, drone and content for IT parks and corporate campuses.",
+  "h1": "Video Production Company in Noida",
+  "pricing": ""
+ },
+ "video-production-services": {
+  "title": "Production Services in Delhi NCR | YTWC",
+  "desc": "Full-service video production in Delhi NCR \u2014 corporate films, ad films, industrial, photography, product, events and drone. Explore all services.",
+  "h1": "Production Services in Delhi NCR",
+  "pricing": ""
+ },
+ "wedding-event-videography": {
+  "title": "Wedding & Event Videography in Gurgaon | Elegant Photo Studio | YTWC Group",
+  "desc": "Wedding videography, pre-wedding shoots and event videography in Gurgaon and Delhi NCR, by Elegant Photo Studio, the weddings and events brand of the YTWC group.",
+  "h1": "Wedding & Event Videography in Gurgaon & Delhi NCR",
+  "pricing": ""
+ }
+}

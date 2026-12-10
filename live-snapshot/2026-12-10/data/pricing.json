@@ -1,0 +1,39 @@
+{
+ "corporate-film-production": {
+  "min": 25000,
+  "max": 50000,
+  "unit": "per project"
+ },
+ "ad-film-production": {
+  "min": 150000,
+  "unit": "per project"
+ },
+ "tvc-production": {
+  "min": 150000,
+  "unit": "per project"
+ },
+ "industrial-photography-videography": {
+  "min": 30000,
+  "unit": "per day"
+ },
+ "corporate-photography": {
+  "min": 15000,
+  "unit": "per day"
+ },
+ "drone-photography-videography": {
+  "min": 15000,
+  "unit": "per shoot"
+ },
+ "social-media-management": {
+  "min": 35000,
+  "unit": "per month"
+ },
+ "digital-marketing": {
+  "min": 35000,
+  "unit": "per month"
+ },
+ "content-creation": {
+  "min": 35000,
+  "unit": "per month"
+ }
+}

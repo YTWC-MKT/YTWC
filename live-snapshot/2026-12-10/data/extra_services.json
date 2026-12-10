@@ -1,0 +1,225 @@
+{
+ "tvc-production__other:min,unit": {
+  "min": 150000,
+  "unit": "per project"
+ },
+ "tvc-production__longform": {
+  "title": "TVC Production in Delhi NCR: What a TVC Ad Shoot Involves",
+  "sections": [
+   {
+    "h": "What is a TVC?",
+    "p": [
+     "A TVC — television commercial — is a paid advertisement film made for broadcast and connected TV, typically 10 to 60 seconds long and delivered to the broadcaster’s technical specification. A TVC shoot is more tightly planned than a social video because every second of airtime is paid for."
+    ]
+   },
+   {
+    "h": "How a TVC ad shoot runs",
+    "bullets": [
+     "Pre-production: concept, script, storyboard, casting, locations and shot lists",
+     "Shoot: multi-camera coverage on Sony cinema cameras with lighting, art direction and sound",
+     "Post: edit, colour grade, VFX, sound design and voiceover",
+     "Delivery: TV master in the required format plus cut-downs for YouTube, Meta and Reels"
+    ]
+   },
+   {
+    "h": "A TVC production house in Gurgaon",
+    "p": [
+     "YTWC works as a TVC production house for brands across Delhi NCR, with the studio, crew and post-production under one roof in Sector 77, Gurugram. Having one team own the concept, the shoot and the finishing keeps the creative consistent and makes revisions faster.",
+     "TVC and ad film packages start from ₹1,50,000 per project. Cast, locations, shoot days and VFX shape the final number, and every quote is itemised."
+    ]
+   }
+  ],
+  "links": [
+   {
+    "label": "Ad film agency in Gurgaon",
+    "to": "/services/ad-film-production"
+   },
+   {
+    "label": "Corporate film production",
+    "to": "/services/corporate-film-production"
+   },
+   {
+    "label": "Pricing",
+    "to": "/pricing"
+   }
+  ]
+ },
+ "tvc-production__other:cat": {
+  "cat": "Ad Films"
+ },
+ "video-editing-services__other:cat": {
+  "cat": "Corporate Films"
+ },
+ "blog_tvc": {
+  "slug": "tvc-vs-digital-ad-film-cost-timeline-delhi-ncr",
+  "title": "TVC vs Digital Ad Film: Cost and Timeline in Delhi NCR",
+  "cat": "Ad Films",
+  "excerpt": "What separates a TV commercial from a digital ad film, what each costs to make, how long each takes, and how to choose.",
+  "date": "2026-10-13",
+  "img": "<mo>",
+  "meta": {
+   "title": "TVC vs Digital Ad Film: Cost & Timeline Delhi NCR | YTWC",
+   "description": "TVC vs digital ad film explained for Delhi NCR brands — differences, starting costs (from ₹1,50,000), production timeline and which to choose."
+  },
+  "body": [
+   {
+    "type": "p",
+    "text": "Brands in Delhi NCR often ask whether they need a TVC or a digital ad film. The answer depends on where your audience watches, how much you want to spend and how fast you need to launch. Here is how the two compare."
+   },
+   {
+    "type": "h2",
+    "text": "What Is a TVC?"
+   },
+   {
+    "type": "p",
+    "text": "A TVC, or television commercial, is an advertisement made for broadcast and connected TV. It is usually 10 to 60 seconds long, delivered to the broadcaster's technical specification and planned tightly, because every second of airtime is paid for. Most TVCs involve a script, storyboard, casting, art direction and a full crew."
+   },
+   {
+    "type": "h2",
+    "text": "What Is a Digital Ad Film?"
+   },
+   {
+    "type": "p",
+    "text": "A digital ad film is made for platforms such as YouTube, Meta, Reels and Shorts. It is usually shorter, framed for mobile, and often produced as several variations so you can test different hooks against each other. The production can be leaner than a TVC, but the creative still has to earn attention in the first few seconds."
+   },
+   {
+    "type": "h2",
+    "text": "TVC vs Digital Ad Film at a Glance"
+   },
+   {
+    "type": "table",
+    "head": [
+     "",
+     "TVC",
+     "Digital ad film"
+    ],
+    "rows": [
+     [
+      "Where it runs",
+      "TV and connected TV, plus digital cut-downs",
+      "YouTube, Meta, Reels, Shorts"
+     ],
+     [
+      "Typical scale",
+      "Larger: cast, art direction, multi-camera",
+      "Often leaner, shot in batches"
+     ],
+     [
+      "Formats",
+      "TV master plus cut-downs",
+      "Vertical, square and wide versions"
+     ],
+     [
+      "Starting price at YTWC",
+      "from ₹1,50,000 per project",
+      "from ₹1,50,000 per project"
+     ],
+     [
+      "Speed",
+      "Longer; scope dependent",
+      "Simple ads in about 1–2 weeks"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Our ad film and TVC packages start from ₹1,50,000 per project. Scope then decides the final figure, which is why we itemise every quote."
+   },
+   {
+    "type": "callout",
+    "service": {
+     "title": "TVC Production House in Delhi NCR",
+     "path": "/services/tvc-production"
+    },
+    "text": "See how a TVC shoot runs, from concept to broadcast delivery."
+   },
+   {
+    "type": "h2",
+    "text": "What Drives the Cost"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Cast, and the usage rights you need (platforms, duration, regions)",
+     "Number of locations and shoot days",
+     "Sets, props and art direction",
+     "VFX, motion graphics and sound design",
+     "Voiceover and licensed music",
+     "How many versions and cut-downs you want"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "How Long Does It Take?"
+   },
+   {
+    "type": "p",
+    "text": "The timeline follows the stages of production: brief and concept, pre-production (casting, locations and permissions), shoot, post-production and delivery. Simple digital ads can be delivered in about one to two weeks. Full TVCs take longer because of casting, approvals and finishing to broadcast specification. We confirm a schedule in your quote, so you know the dates before you commit."
+   },
+   {
+    "type": "h3",
+    "text": "What Can Slow a Project Down"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Late sign-off on the script or storyboard",
+     "Casting and location approvals",
+     "Several rounds of revisions arriving separately",
+     "Music or usage-rights clearances"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Which Should You Choose?"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Reaching a broad audience through TV or connected TV: a TVC",
+     "Running performance campaigns on Meta and YouTube: a digital ad film",
+     "Launching a product on a tight timeline: a digital ad film, with a TVC to follow if the campaign works",
+     "Wanting both: plan one shoot that produces a hero film and a set of cut-downs"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Many brands get the best value from a single shoot day planned for both outputs, rather than commissioning a TVC and a digital campaign separately."
+   },
+   {
+    "type": "callout",
+    "service": {
+     "title": "Ad Film & TVC Production House",
+     "path": "/services/ad-film-production"
+    },
+    "text": "Compare ad film packages and see our process from brief to launch."
+   }
+  ],
+  "faqs": [
+   {
+    "q": "What is the difference between a TVC and a digital ad film?",
+    "a": "A TVC is made for television and connected TV and delivered to broadcast specification. A digital ad film is made for platforms such as YouTube, Meta and Reels, usually shorter, framed for mobile and often produced in several variations."
+   },
+   {
+    "q": "How much does a TVC or ad film cost in Delhi NCR?",
+    "a": "Our ad film and TVC packages start from ₹1,50,000 per project. Cast, locations, shoot days, VFX and the number of versions decide the final figure, and we send an itemised quote within 24 hours."
+   },
+   {
+    "q": "How long does a digital ad film take?",
+    "a": "Simple digital ads can be delivered in about 1–2 weeks. Full TVCs take longer depending on scope, and we confirm the schedule in your quote."
+   },
+   {
+    "q": "Can one shoot give me both a TVC and digital ads?",
+    "a": "Yes. We plan the shoot so the same production day yields the TV master and cut-downs for YouTube, Meta, Reels and Shorts."
+   },
+   {
+    "q": "Do you handle casting and locations?",
+    "a": "Yes. Casting, locations and permissions are part of our production service."
+   }
+  ],
+  "relatedService": {
+   "title": "Ad Film & TVC Production",
+   "path": "/services/ad-film-production"
+  }
+ }
+}
