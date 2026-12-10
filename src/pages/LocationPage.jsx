@@ -10,6 +10,7 @@ import Icon from "../components/Icon";
 import { SERVICES, COMPANY, mapsDirectionsLink, mapsEmbedSrc } from "../data/site";
 import { LOCATIONS } from "../data/locations";
 import { localBusinessSchema, faqSchema } from "../data/seo";
+import { unsplashSrcSet } from "../lib/img";
 
 export default function LocationPage({ locationKey }) {
   const loc = LOCATIONS[locationKey];
@@ -35,7 +36,7 @@ export default function LocationPage({ locationKey }) {
 
       {/* Hero */}
       <section className="relative py-24 md:py-32 overflow-hidden" data-testid="location-hero">
-        <img src={loc.heroImg} alt={loc.heroAlt} loading="lazy" className="absolute inset-0 w-full h-full object-cover opacity-30" />
+        <img src={loc.heroImg} srcSet={unsplashSrcSet(loc.heroImg)} sizes="100vw" alt={loc.heroAlt} loading="eager" fetchPriority="high" decoding="async" className="absolute inset-0 w-full h-full object-cover opacity-30" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/80 to-[#0A0A0A]/60" />
         <div className="relative max-w-4xl mx-auto px-6 md:px-12 text-center">
           <p className="text-xs uppercase tracking-[0.3em] text-gold mb-6">{loc.eyebrow}</p>

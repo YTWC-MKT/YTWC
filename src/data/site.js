@@ -117,17 +117,17 @@ export const NAV = [
 
 export const IMAGES = {
   heroHome:
-    "https://images.unsplash.com/photo-1607276159787-9ef4db5c0d0b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHw0fHxjaW5lbWF0aWMlMjBmaWxtJTIwY2FtZXJhJTIwc2V0fGVufDB8fHx8MTc4MzQwODA2MHww&ixlib=rb-4.1.0&q=85",
+    "https://images.unsplash.com/photo-1607276159787-9ef4db5c0d0b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHw0fHxjaW5lbWF0aWMlMjBmaWxtJTIwY2FtZXJhJTIwc2V0fGVufDB8fHx8MTc4MzQwODA2MHww&ixlib=rb-4.1.0&q=75&w=1600",
   heroService:
-    "https://images.unsplash.com/photo-1632187989763-c9c620420b4d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBmaWxtJTIwY3JldyUyMHdvcmtpbmclMjBvbiUyMHNldHxlbnwwfHx8fDE3ODM0MDgwNzJ8MA&ixlib=rb-4.1.0&q=85",
+    "https://images.unsplash.com/photo-1632187989763-c9c620420b4d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBmaWxtJTIwY3JldyUyMHdvcmtpbmclMjBvbiUyMHNldHxlbnwwfHx8fDE3ODM0MDgwNzJ8MA&ixlib=rb-4.1.0&q=75&w=1600",
   corporateOffice:
-    "https://images.unsplash.com/photo-1714974528718-b3b52f91c334?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBjb3Jwb3JhdGUlMjBidXNpbmVzcyUyMG1lZXRpbmd8ZW58MHx8fHwxNzgzNDA4MDczfDA&ixlib=rb-4.1.0&q=85",
+    "https://images.unsplash.com/photo-1714974528718-b3b52f91c334?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBjb3Jwb3JhdGUlMjBidXNpbmVzcyUyMG1lZXRpbmd8ZW58MHx8fHwxNzgzNDA4MDczfDA&ixlib=rb-4.1.0&q=75&w=1600",
   camera:
-    "https://images.unsplash.com/photo-1619099619226-f96e319e3732?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwzfHxjaW5lbWF0aWMlMjBmaWxtJTIwY2FtZXJhJTIwc2V0fGVufDB8fHx8MTc4MzQwODA2MHww&ixlib=rb-4.1.0&q=85",
+    "https://images.unsplash.com/photo-1619099619226-f96e319e3732?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwzfHxjaW5lbWF0aWMlMjBmaWxtJTIwY2FtZXJhJTIwc2V0fGVufDB8fHx8MTc4MzQwODA2MHww&ixlib=rb-4.1.0&q=75&w=1600",
   drone:
-    "https://images.unsplash.com/photo-1768571845597-38f066307f1e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODh8MHwxfHNlYXJjaHwzfHxkcm9uZSUyMGZseWluZyUyMGNpdHlzY2FwZXxlbnwwfHx8fDE3ODM0MDgwNjB8MA&ixlib=rb-4.1.0&q=85",
+    "https://images.unsplash.com/photo-1768571845597-38f066307f1e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODh8MHwxfHNlYXJjaHwzfHxkcm9uZSUyMGZseWluZyUyMGNpdHlzY2FwZXxlbnwwfHx8fDE3ODM0MDgwNjB8MA&ixlib=rb-4.1.0&q=75&w=1600",
   crew:
-    "https://images.unsplash.com/photo-1581609784724-68d753c36494?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBmaWxtJTIwY3JldyUyMHdvcmtpbmclMjBvbiUyMHNldHxlbnwwfHx8fDE3ODM0MDgwNzJ8MA&ixlib=rb-4.1.0&q=85",
+    "https://images.unsplash.com/photo-1581609784724-68d753c36494?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBmaWxtJTIwY3JldyUyMHdvcmtpbmclMjBvbiUyMHNldHxlbnwwfHx8fDE3ODM0MDgwNzJ8MA&ixlib=rb-4.1.0&q=75&w=1600",
 };
 
 export const SERVICES = [

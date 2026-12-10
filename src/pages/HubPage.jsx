@@ -7,6 +7,7 @@ import Seo from "../components/Seo";
 import { CTAPair } from "../components/CTAButtons";
 import { HUBS } from "../data/hubs";
 import { faqSchema } from "../data/seo";
+import { unsplashSrcSet } from "../lib/img";
 
 export default function HubPage({ hubKey }) {
   const hub = HUBS[hubKey];
@@ -20,7 +21,7 @@ export default function HubPage({ hubKey }) {
 
       {/* Hero */}
       <section className="relative py-24 md:py-32 overflow-hidden" data-testid="hub-hero">
-        <img src={hub.heroImg} alt={hub.heroAlt} loading="lazy" className="absolute inset-0 w-full h-full object-cover opacity-25" />
+        <img src={hub.heroImg} srcSet={unsplashSrcSet(hub.heroImg)} sizes="100vw" alt={hub.heroAlt} loading="eager" fetchPriority="high" decoding="async" className="absolute inset-0 w-full h-full object-cover opacity-25" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/85 to-[#0A0A0A]/60" />
         <div className="relative max-w-4xl mx-auto px-6 md:px-12">
           <p className="text-xs uppercase tracking-[0.3em] text-gold mb-6">{hub.eyebrow}</p>

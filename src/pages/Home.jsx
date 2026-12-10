@@ -10,6 +10,7 @@ import VideoModal from "../components/VideoModal";
 import { SERVICES, STATS, WHY, TESTIMONIALS, HOME_FAQS, IMAGES, CLIENTS, COMPANY } from "../data/site";
 import { faqSchema, webSiteSchema, videoListSchema } from "../data/seo";
 import latestVideosData from "../data/latestVideos.json";
+import { unsplashSrcSet } from "../lib/img";
 
 const recent = latestVideosData.videos.slice(0, 4);
 
@@ -26,7 +27,7 @@ export default function Home() {
       />
       {/* Hero */}
       <section className="relative min-h-screen flex items-center overflow-hidden" data-testid="hero-section">
-        <img src={IMAGES.heroHome} alt="cinematic corporate video shoot on a film set in Gurgaon" className="absolute inset-0 w-full h-full object-cover" />
+        <img src={IMAGES.heroHome} srcSet={unsplashSrcSet(IMAGES.heroHome)} sizes="100vw" alt="cinematic corporate video shoot on a film set in Gurgaon" fetchPriority="high" decoding="async" width="1600" height="1067" className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0A0A0A] via-[#0A0A0A]/85 to-[#0A0A0A]/40" />
         <div className="relative max-w-[1440px] mx-auto px-6 md:px-12 pt-28 pb-16 w-full">
           <div className="max-w-3xl animate-fade-up">

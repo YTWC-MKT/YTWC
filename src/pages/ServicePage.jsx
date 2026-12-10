@@ -15,6 +15,7 @@ import { SERVICE_GUIDES } from "../data/guides";
 import { SERVICES, PORTFOLIO, MARKETING_SLUGS } from "../data/site";
 import { LIVE_SLUGS } from "../data/liveServices";
 import { serviceSchema, faqSchema } from "../data/seo";
+import { unsplashSrcSet } from "../lib/img";
 
 // Maps each service to the most relevant portfolio category (and, where
 // several services share "Photography", a subcat) so a page like "Real
@@ -104,7 +105,7 @@ export default function ServicePage() {
             <CTAPair className="mt-9" prefix="service-hero-" />
           </div>
           <div className="relative aspect-[4/3] overflow-hidden">
-            <img src={data.hero} alt={data.heroAlt} loading="lazy" className="w-full h-full object-cover" />
+            <img src={data.hero} srcSet={unsplashSrcSet(data.hero)} sizes="(min-width: 1024px) 50vw, 100vw" alt={data.heroAlt} loading="eager" fetchPriority="high" decoding="async" width="1600" height="1200" className="w-full h-full object-cover" />
           </div>
         </div>
       </section>
