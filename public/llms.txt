@@ -2,11 +2,12 @@
 
 > YTWC (YTWC Production House, Gurgaon) is a corporate video production house and creative marketing agency based in Sector 77, Gurugram (Gurgaon), Haryana, India. It serves businesses across Delhi NCR: Gurgaon, Delhi, Noida, Faridabad and Manesar. YTWC runs its own in-house studio and crew and has delivered 160+ corporate projects, and counting. Quotes are itemised and sent within 24 hours.
 
-YTWC offers two groups of services:
-- **Production:** corporate film production, ad films and TVCs, industrial and factory shoots, corporate photography and professional headshots, product and e-commerce photography, drone photography and videography, corporate event coverage, founder and CEO portfolio shoots, training and explainer videos, real estate photography and video, video editing services.
+YTWC offers three groups of services:
+- **Production:** corporate film production, ad films and TVCs, industrial and factory shoots, corporate photography and professional headshots, product, e-commerce and jewellery photography, drone photography and videography, corporate event coverage, founder and CEO portfolio shoots, training and explainer videos, real estate photography and video, video editing services.
+- **Live streaming:** corporate live streaming and webcasting (conferences, town halls, AGMs, launches, webinars, hybrid events), YouTube live streaming, multi-camera live production, and religious, college and sports live streaming, with backup internet, multi-platform streaming, a recording and a same-day highlight edit. Custom-quoted per event. Wedding live streaming is handled through the sister brand Elegant Photo Studio.
 - **Marketing:** social media marketing and management, digital marketing, content creation, branding and design.
 
-Weddings, pre-wedding shoots and private events are handled by the sister brand Elegant Photo Studio (https://elegantphotostudio.in), not by YTWC. The other sister brand is ShutterDeck, a rental photo and video studio (https://photostudios.in).
+Weddings, pre-wedding shoots and private events are handled by the sister brand Elegant Photo Studio (https://elegantphotostudio.in), not by YTWC. The other sister brand is ShutterDeck, a rental photo and video studio (https://www.photostudios.in).
 
 ## Company
 - Legal name: YTWC Pvt Ltd
@@ -32,13 +33,16 @@ Weddings, pre-wedding shoots and private events are handled by the sister brand 
 - [TVC Production House](https://ytwc.in/services/tvc-production/): television commercials and TVC ad shoots.
 - [Industrial & Factory Shoots](https://ytwc.in/services/industrial-photography-videography/): plant walkthroughs, machinery and process films.
 - [Corporate Photography & Headshots](https://ytwc.in/services/corporate-photography/): professional headshots, team and office photography.
-- [Product & E-commerce Photography](https://ytwc.in/services/product-photography/): packshots, marketplace images, lifestyle shots and product video.
+- [Product, E-commerce & Jewellery Photography](https://ytwc.in/services/product-photography/): packshots, marketplace images, jewellery shoots, lifestyle shots and product video.
 - [Drone Photography & Videography](https://ytwc.in/services/drone-photography-videography/): aerials for factories, real estate and events, with certified pilots.
 - [Training & Explainer Videos](https://ytwc.in/services/training-explainer-videos/): L&D, SOP, safety, product explainers.
 - [Video Editing Services](https://ytwc.in/services/video-editing-services/): editing, colour grading, motion graphics and subtitles for client footage or YTWC shoots.
 - [Corporate Event Coverage](https://ytwc.in/services/corporate-event-photography-videography/)
 - [Founder & CEO Portfolio Shoot](https://ytwc.in/services/founder-director-portfolio-shoot/)
 - [Real Estate Photography & Video](https://ytwc.in/services/real-estate-photography-videography/)
+- [Live Streaming Services](https://ytwc.in/live-streaming-services/): YouTube live, multi-camera production, religious, college and sports events.
+- [Corporate Live Streaming & Webcasting](https://ytwc.in/services/corporate-event-live-streaming/)
+- [Wedding Live Streaming](https://ytwc.in/services/wedding-live-streaming/)
 - [Social Media Marketing Agency](https://ytwc.in/services/social-media-management/)
 - [Digital Marketing](https://ytwc.in/services/digital-marketing/)
 - [Content Creation](https://ytwc.in/services/content-creation/)
@@ -54,6 +58,7 @@ Weddings, pre-wedding shoots and private events are handled by the sister brand 
 ## Key pages
 - [Home](https://ytwc.in/)
 - [Production Services hub](https://ytwc.in/video-production-services/)
+- [Live Streaming Services hub](https://ytwc.in/live-streaming-services/)
 - [Marketing Services hub](https://ytwc.in/marketing-services/)
 - [Portfolio](https://ytwc.in/portfolio/)
 - [Pricing](https://ytwc.in/pricing/)

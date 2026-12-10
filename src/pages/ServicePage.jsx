@@ -13,6 +13,7 @@ import VideoModal, { getEmbedUrl } from "../components/VideoModal";
 import { SERVICE_PAGES } from "../data/services";
 import { SERVICE_GUIDES } from "../data/guides";
 import { SERVICES, PORTFOLIO, MARKETING_SLUGS } from "../data/site";
+import { LIVE_SLUGS } from "../data/liveServices";
 import { serviceSchema, faqSchema } from "../data/seo";
 
 // Maps each service to the most relevant portfolio category (and, where
@@ -36,6 +37,8 @@ const SERVICE_PORTFOLIO_MATCH = {
   "digital-marketing": { cat: "Photography" },
   "content-creation": { cat: "Photography" },
   "branding-design": { cat: "Photography" },
+  "corporate-event-live-streaming": { cat: "Photography", subcat: "event" },
+  "wedding-live-streaming": { cat: "Photography", subcat: "event" },
 };
 
 export default function ServicePage() {
@@ -58,8 +61,11 @@ export default function ServicePage() {
     : PORTFOLIO.filter((p) => p.cat === match.cat);
   const work = (matchedWork.length ? matchedWork : PORTFOLIO).slice(0, 3);
   const isMarketing = MARKETING_SLUGS.includes(slug);
+  const isLive = LIVE_SLUGS.includes(slug);
   const hub = isMarketing
     ? { label: "Marketing Services", to: "/marketing-services" }
+    : isLive
+    ? { label: "Live Streaming Services", to: "/live-streaming-services" }
     : { label: "Production Services", to: "/video-production-services" };
   const path = `/services/${slug}`;
 
@@ -87,7 +93,7 @@ export default function ServicePage() {
       <section className="py-16 md:py-24" data-testid="service-hero">
         <div className="max-w-[1440px] mx-auto px-6 md:px-12 grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="text-xs uppercase tracking-[0.3em] text-gold mb-6">{isMarketing ? "Marketing Service" : "Production Service"}</p>
+            <p className="text-xs uppercase tracking-[0.3em] text-gold mb-6">{isMarketing ? "Marketing Service" : isLive ? "Live Streaming" : "Production Service"}</p>
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-white">{data.h1}</h1>
             <p className="mt-6 text-lg text-white/70 leading-relaxed">{data.subline}</p>
             {data.badge && (

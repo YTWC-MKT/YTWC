@@ -85,3 +85,12 @@ GoodFirms also needs founding year + employee count); named client case studies;
 fill the two Excel trackers (`YTWC_Stock_Photo_Replacement_List.xlsx`, `YTWC_All_Video_Placeholders.xlsx`) with real photos/videos; delete the TEST 2–5 emails;
 rotate the Hostinger API token that was pasted in chat on 2026-09-15.
 **Claude:** page speed pass (portfolio JPGs are 190–450 KB; Core Web Vitals show no data yet); more blog posts from the report; re-run the SEO report around 7 Jan 2027.
+
+## Repo sync + live streaming / keyword port (2026-12-10, branch sync-live-source-2026-12-10, NOT deployed)
+- Repo YTWC-MKT/ytwc now mirrors this folder at the repo root (CRA app, no frontend/ subfolder). `.env`, `node_modules`, `build`, `backups` are git-ignored.
+- Ported from branch ccr-44a7fe23-0v113q onto this source: Live Streaming hub `/live-streaming-services/` + `/services/corporate-event-live-streaming/` + `/services/wedding-live-streaming/`
+  (`src/data/liveServices.js`, nav group, footer links, hub sections, sitemap, llms files); jewellery on product-photography; keyword retargets for digital-marketing and branding-design;
+  ShutterDeck link now https://www.photostudios.in.
+- Deliberately NOT ported (they would change live pages): the 301 `/wedding-event-videography/` -> elegantphotostudio.in, the 301 `/services/tvc-production/` -> ad-film-production,
+  and the branch's older video-editing / explainer retargets (this source already has newer versions). All live prices unchanged.
+- Build + prerender verified (49 routes). Deploy still needs the usual backup first and an explicit "deploy".

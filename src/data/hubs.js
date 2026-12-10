@@ -1,4 +1,5 @@
 import { IMAGES } from "./site";
+import { LIVE_HUB } from "./liveServices";
 
 // Hub pages: /video-production-services and /marketing-services
 export const HUBS = {
@@ -18,7 +19,7 @@ export const HUBS = {
       { slug: "tvc-production", title: "TVC Production House", desc: "Television commercials and TVC ad shoots, concept to broadcast delivery." },
       { slug: "industrial-photography-videography", title: "Industrial & Factory Shoots", desc: "Plant walkthroughs and machinery films across the NCR industrial belt." },
       { slug: "corporate-photography", title: "Corporate Photography", desc: "Headshots, team and office photography with editorial polish." },
-      { slug: "product-photography", title: "Product Photography & Videography", desc: "E-commerce, catalogue and studio product films that sell." },
+      { slug: "product-photography", title: "Product Photography & Videography", desc: "Product and jewellery shoots: e-commerce, catalogue and studio product films that sell." },
       { slug: "corporate-event-photography-videography", title: "Corporate Event Coverage", desc: "Conferences, townhalls, launches and award nights." },
       { slug: "founder-director-portfolio-shoot", title: "Founder & CEO Portfolio Shoot", desc: "Executive portraits and personal branding for leaders." },
       { slug: "training-explainer-videos", title: "Training & Explainer Videos", desc: "L&D, SOP, safety and explainer video production." },
@@ -61,4 +62,6 @@ export const HUBS = {
     ],
     relatedHub: { title: "Production Services", to: "/video-production-services" },
   },
+
+  "live-streaming-services": LIVE_HUB,
 };

@@ -1,4 +1,5 @@
 import { IMAGES } from "./site";
+import { LIVE_PAGES } from "./liveServices";
 
 // Full content for every service page. ServicePage.jsx renders from here.
 export const SERVICE_PAGES = {
@@ -173,17 +174,17 @@ export const SERVICE_PAGES = {
 
   "product-photography": {
     hero: IMAGES.camera,
-    h1: "Product & E-commerce Photography in Gurgaon — Packshots, Photoshoots & Video",
-    subline: "E-commerce shoots, catalogue photography, lifestyle product images and studio product films that make your products sell — shot in our controlled Gurgaon studio for brands across Delhi NCR.",
+    h1: "Product, E-commerce & Jewellery Photography in Gurgaon — Packshots, Photoshoots & Video",
+    subline: "Product shoots of every kind, including jewellery: e-commerce, catalogue and lifestyle photography and studio product films that make your products sell, shot in our controlled Gurgaon studio for brands across Delhi NCR.",
     heroAlt: "product photography setup with studio lighting in Gurgaon",
     serviceType: "Product Photography and Videography",
-    meta: { title: "Product & E-commerce Photography Gurgaon | Product Photoshoot | YTWC", description: "Product photography and e-commerce photoshoots in Gurgaon: white-background packshots, lifestyle shots and product videos for Amazon, Flipkart and D2C brands across Delhi NCR." },
+    meta: { title: "Product, E-commerce & Jewellery Photography Gurgaon | YTWC", description: "Product photography, e-commerce photoshoots and jewellery photoshoots in Gurgaon: white-background packshots, lifestyle shots and product videos for Amazon, Flipkart and D2C brands across Delhi NCR." },
     included: [
       { icon: "ShoppingBag", title: "E-commerce Shoots", desc: "Marketplace-ready packshots on clean white backgrounds, captured on Canon camera systems." },
       { icon: "BookOpen", title: "Catalogue Photography", desc: "Consistent, high-volume imagery for catalogues and listings." },
       { icon: "Sparkles", title: "Lifestyle Product Shoots", desc: "Styled, in-context imagery that tells a product story." },
       { icon: "Video", title: "Studio Product Films", desc: "360° spins, demos and short product videos." },
-      { icon: "Sun", title: "Controlled Lighting", desc: "Precise studio lighting for accurate colour and detail." },
+      { icon: "Gem", title: "Jewellery Photography", desc: "Close-up, controlled-lighting shots that bring out the detail and shine of jewellery." },
       { icon: "Wand2", title: "Retouch & Clipping", desc: "Retouching, background clipping and format exports." },
     ],
     process: ["Brief", "Style", "Shoot", "Retouch", "Deliver"],
@@ -192,11 +193,14 @@ export const SERVICE_PAGES = {
     why: [
       "Dedicated studio in Sector 77 for controlled, repeatable results.",
       "High-volume catalogue capability with consistent output.",
+      "Jewellery and all kinds of products, with precise studio lighting for accurate colour and detail.",
       "Both stills and product video from a single session.",
       "Marketplace-compliant exports for Amazon, Flipkart and D2C sites.",
     ],
     pricing: "Product shoot packages are custom-quoted by SKU count and deliverables — get a tailored quote within 24 hours.",
     faqs: [
+      { q: "Do you do jewellery photography?", a: "Yes. We shoot jewellery in our Gurgaon studio with controlled lighting, for catalogues, e-commerce listings and campaigns, in stills and short videos." },
+      { q: "Which kinds of products do you shoot?", a: "We shoot all kinds of products, from jewellery and accessories to consumer goods and industrial items. Share your product list for a quote." },
       { q: "Do you shoot for e-commerce marketplaces?", a: "Yes. We deliver marketplace-compliant packshots and listings imagery for Amazon, Flipkart and your own D2C store." },
       { q: "Can you do both photos and video in one shoot?", a: "Yes — we capture stills and product video together to save time and cost." },
       { q: "Do you offer lifestyle product shots?", a: "We do styled, in-context lifestyle imagery in addition to clean studio packshots." },
@@ -284,7 +288,7 @@ export const SERVICE_PAGES = {
       title: "Shoot at ShutterDeck Studio",
       body: "Prefer a fully-equipped studio environment? Our sister brand ShutterDeck offers a premium rental photo/video studio in Gurgaon — ideal for founder portrait sessions.",
       label: "Visit ShutterDeck",
-      href: "https://photostudios.in",
+      href: "https://www.photostudios.in",
     },
     faqs: [
       { q: "What do I get from a founder portfolio shoot?", a: "A curated, retouched gallery of executive portraits plus optional short-form video — ready for LinkedIn, press and your website." },
@@ -479,11 +483,11 @@ export const SERVICE_PAGES = {
 
   "digital-marketing": {
     hero: IMAGES.heroHome,
-    h1: "Digital Marketing Agency in Gurgaon, Delhi NCR",
+    h1: "Digital Marketing Agency & Company in Gurgaon (Gurugram), Delhi NCR",
     subline: "Performance advertising on Meta and Google, SEO and lead generation that drive measurable ROI for businesses across Gurgaon and Delhi NCR.",
     heroAlt: "digital marketing team reviewing campaign performance in Gurgaon",
     serviceType: "Digital Marketing",
-    meta: { title: "Digital Marketing Agency Gurgaon | YTWC", description: "Digital marketing agency in Gurgaon, Delhi NCR — Meta & Google performance ads, SEO and lead generation with measurable ROI." },
+    meta: { title: "Digital Marketing Agency Gurgaon | Performance & SEO | YTWC", description: "Digital marketing agency in Gurgaon (Gurugram): Meta and Google performance marketing, SEO and lead generation with measurable ROI. Get a quote." },
     included: [
       { icon: "Target", title: "Meta & Google Ads", desc: "Performance campaigns built around clear ROAS goals." },
       { icon: "Search", title: "SEO", desc: "Technical, on-page and local SEO to grow organic traffic." },
@@ -507,6 +511,8 @@ export const SERVICE_PAGES = {
       { q: "Do you do SEO as well?", a: "Yes — technical, on-page and local SEO to grow organic visibility across Delhi NCR." },
       { q: "How do you measure ROI?", a: "We set up proper tracking and attribution and report on leads, cost-per-lead and ROAS." },
       { q: "Do you also create the ad creative?", a: "Yes. As a production house we produce the video and creative that powers the campaigns." },
+      { q: "Are you a digital marketing company in Gurugram?", a: "Yes. We are a production house and marketing agency based in Sector 77, Gurugram, serving Gurgaon, Delhi, Noida and the wider NCR." },
+      { q: "Do you offer performance marketing?", a: "Yes. We run paid campaigns on Meta and Google aimed at leads and sales, with tracking so you can see cost per lead and ROAS." },
       { q: "What's the typical budget?", a: "It varies by goal and market. Share your objectives for a custom quote within 24 hours." },
     ],
     related: [
@@ -559,11 +565,11 @@ export const SERVICE_PAGES = {
 
   "branding-design": {
     hero: IMAGES.corporateOffice,
-    h1: "Branding & Design Services in Gurgaon",
+    h1: "Branding Agency in Gurgaon: Logo, Brand Identity & Design",
     subline: "Brand identity, logo and visual systems, and marketing collateral design for businesses in Gurgaon and across Delhi NCR — a coherent brand across every touchpoint.",
     heroAlt: "branding and design studio work for a Gurgaon company",
     serviceType: "Branding and Design",
-    meta: { title: "Branding & Design Services Gurgaon | YTWC", description: "Branding & design services in Gurgaon — logo design, visual identity systems and marketing collateral for Delhi NCR businesses." },
+    meta: { title: "Branding Agency Gurgaon | Logo & Brand Identity | YTWC", description: "Branding agency in Gurgaon: logo design, brand identity systems and marketing collateral for Delhi NCR businesses. Get a custom quote in 24 hours." },
     included: [
       { icon: "PenTool", title: "Logo & Identity", desc: "Distinctive logos and complete identity systems." },
       { icon: "Palette", title: "Visual Systems", desc: "Colour, type and design rules that scale." },
@@ -583,6 +589,7 @@ export const SERVICE_PAGES = {
     ],
     pricing: "Branding projects are custom-quoted by scope — get a tailored quote within 24 hours.",
     faqs: [
+      { q: "Are you a branding agency in Gurgaon?", a: "Yes. We are based in Sector 77, Gurugram and handle logo design, brand identity and collateral for businesses across Delhi NCR." },
       { q: "Do you design logos and full identities?", a: "Yes — from logo design to complete visual identity systems and guidelines." },
       { q: "Can you refresh our existing brand?", a: "Yes. We modernise brands while preserving the equity you've built." },
       { q: "Do you design marketing collateral?", a: "We design decks, brochures, social templates, packaging and print-ready collateral." },
@@ -677,3 +684,6 @@ SERVICE_PAGES["video-editing-services"] = {
   ],
   relatedLine: false,
 };
+
+// Live streaming pages (corporate webcasting, wedding live streaming) — see liveServices.js
+Object.assign(SERVICE_PAGES, LIVE_PAGES);

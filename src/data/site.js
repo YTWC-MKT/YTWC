@@ -77,13 +77,22 @@ export const MENU_SERVICES = {
       { label: "TVC Production House", to: "/services/tvc-production" },
       { label: "Industrial & Factory Shoots", to: "/services/industrial-photography-videography" },
       { label: "Corporate Photography", to: "/services/corporate-photography" },
-      { label: "Product Photography & Video", to: "/services/product-photography" },
+      { label: "Product & Jewellery Photography", to: "/services/product-photography" },
       { label: "Corporate Event Coverage", to: "/services/corporate-event-photography-videography" },
       { label: "Founder & CEO Portfolio Shoot", to: "/services/founder-director-portfolio-shoot" },
       { label: "Training & Explainer Videos", to: "/services/training-explainer-videos" },
       { label: "Real Estate Photography & Video", to: "/services/real-estate-photography-videography" },
       { label: "Video Editing Services", to: "/services/video-editing-services" },
       { label: "Drone & Aerial Photography", to: "/services/drone-photography-videography" },
+    ],
+  },
+  live: {
+    hub: { label: "Live Streaming Services", to: "/live-streaming-services" },
+    items: [
+      { label: "Corporate Live Streaming & Webcasting", to: "/services/corporate-event-live-streaming" },
+      { label: "Wedding Live Streaming", to: "/services/wedding-live-streaming" },
+      { label: "YouTube Live Streaming", to: "/live-streaming-services#youtube-live-streaming" },
+      { label: "Multi-Camera Live Production", to: "/live-streaming-services#multi-camera-live-production" },
     ],
   },
   marketing: {
