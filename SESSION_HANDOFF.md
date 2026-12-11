@@ -106,6 +106,10 @@ rotate the Hostinger API token that was pasted in chat on 2026-09-15.
   wedding-event-videography still return 200 (no redirects added); www -> non-www 301 works; sitemap has 49 URLs; /api/contact.php still exists.
 - `npm run indexnow` submitted 49 URLs (HTTP 200). Still manual: Google Search Console "Request indexing" for the 3 live-streaming pages,
   Google Business Profile services, and links back from elegantphotostudio.in and photostudios.in.
+- Re-verified from the local machine on 2026-12-11 (read-only, no redeploy): titles, prices and the Services menu Live Streaming column all match;
+  `npm run indexnow` run again (49 URLs, HTTP 200). Local backup of the post-deploy live site: `ytwc_live_backup_20261211_114332.zip`
+  (local `backups/`, git-ignored; it does NOT contain the old bundle, so it cannot roll back to the pre-deploy site).
+- Local machine now has Git, Node and gh; repo clone is `F:\Claude\YTWC Final\repo` (the older non-git folder above it is the pre-sync copy).
 - Audit follow-ups not fixable in code: GA4 `close_convert_lead` vs `form_submit` may double count (check the GA4 key-event setup);
   /careers produced 18 of 34 key events (job applications, not client leads).
 
