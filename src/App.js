@@ -1,6 +1,7 @@
 import "@/index.css";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Layout from "@/components/Layout";
+import GtmPageViews from "@/components/GtmPageViews";
 import Home from "@/pages/Home";
 import HubPage from "@/pages/HubPage";
 import ServicePage from "@/pages/ServicePage";
@@ -24,6 +25,7 @@ import TermsConditions from "@/pages/TermsConditions";
 export function AppRoutes() {
   return (
     <Layout>
+      <GtmPageViews />
       <Routes>
         <Route path="/" element={<Home />} />
 
