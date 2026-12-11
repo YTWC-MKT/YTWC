@@ -112,6 +112,15 @@ rotate the Hostinger API token that was pasted in chat on 2026-09-15.
 - Older local backups (20260915 through 20261014) were deleted on 2026-12-11; only `ytwc_live_backup_20261211_114332` (folder + zip) is kept locally.
   Backup names listed in older sections above no longer exist on disk.
 - Local machine now has Git, Node and gh; repo clone is `F:\Claude\YTWC Final\repo` (the older non-git folder above it is the pre-sync copy).
+- **Deployed again 2026-12-11 (local machine): GA4 `spa_pageview` tracking.** Branch `feat/gtm-spa-pageview` (`src/components/GtmPageViews.jsx`,
+  mounted in `AppRoutes`) merged into `main` and deployed; live bundle is now `main.4df30e41.js`. The owner set up the GTM side first
+  (Custom Event trigger `spa_pageview` + GA4 Event tag `page_view`, GA4 config `send_page_view=false`; steps in `docs/GTM_PAGEVIEWS_AND_GSC_CHECKLIST.md`).
+  Backup taken first: `ytwc_live_backup_20261211_132449.zip` (local `backups/`, git-ignored; contains the previous bundle `main.5de593fb.js`,
+  so it can roll back this deploy). Deployed zip `ytwc_site_20261211_132652.zip` (85 entries, 49 routes); upload via Hostinger TUS +
+  `hosting_websites_deploy-static-site-archive`. Verified live: 3 live-streaming pages, home, /pricing, corporate-film, /contact, /blog return 200 with
+  titles and prices unchanged, 404 page works, sitemap 49 URLs, `.map` blocked (403), www -> non-www 301. IndexNow not re-run (no content change).
+  To check in 24-48 h: GA4 Pages and screens shows pages beyond the entry page, and no doubled page_view counts.
+- Local backups now: `20261211_114332` and `20261211_132449` (folder + zip each).
 - Audit follow-ups not fixable in code: GA4 `close_convert_lead` vs `form_submit` may double count (check the GA4 key-event setup);
   /careers produced 18 of 34 key events (job applications, not client leads).
 
