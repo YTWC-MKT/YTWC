@@ -8,7 +8,7 @@ Live site: https://ytwc.in (Hostinger, static files + one PHP script). Owner: Lo
 2. Copy `public/api/contact.php` into `build/api/` if the build dropped it (CRA copies `public/` as-is, so normally it is already there).
 3. **Back up the live site first**: mirror every file listed in `build/` from https://ytwc.in into `backups/ytwc_live_backup_<timestamp>/`
    (curl each path; add `.htaccess` and `api/contact.php` from `public/` since they are not publicly fetchable), then zip it.
-4. Zip `build/*` and deploy with the Hostinger hosting connector tool `hosting_deploy-static-website`
+4. (Cloud sessions: see "How to deploy from a cloud session" below.) Zip `build/*` and deploy with the Hostinger hosting connector tool `hosting_deploy-static-website`
    (domain `ytwc.in`, username `u209152110`). **Deploy overwrites the live site. Always get the user's explicit "deploy" first.**
 5. Verify live (pages 200, new content present), then `npm run indexnow` (resubmits all sitemap URLs to Bing/Yandex).
 - Backups kept (in `backups/`): `20260915_163821` (original), `20261009_192729`, `20261013_115254`. Any zip can be redeployed to roll back.
@@ -86,7 +86,7 @@ fill the two Excel trackers (`YTWC_Stock_Photo_Replacement_List.xlsx`, `YTWC_All
 rotate the Hostinger API token that was pasted in chat on 2026-09-15.
 **Claude:** page speed pass (portfolio JPGs are 190–450 KB; Core Web Vitals show no data yet); more blog posts from the report; re-run the SEO report around 7 Jan 2027.
 
-## Repo sync + live streaming / keyword port (2026-12-10, branch sync-live-source-2026-12-10, NOT deployed)
+## Repo sync + live streaming / keyword port (2026-12-10; DEPLOYED 2026-12-11, see below)
 - Repo YTWC-MKT/ytwc now mirrors this folder at the repo root (CRA app, no frontend/ subfolder). `.env`, `node_modules`, `build`, `backups` are git-ignored.
 - Ported from branch ccr-44a7fe23-0v113q onto this source: Live Streaming hub `/live-streaming-services/` + `/services/corporate-event-live-streaming/` + `/services/wedding-live-streaming/`
   (`src/data/liveServices.js`, nav group, footer links, hub sections, sitemap, llms files); jewellery on product-photography; keyword retargets for digital-marketing and branding-design;
@@ -94,3 +94,26 @@ rotate the Hostinger API token that was pasted in chat on 2026-09-15.
 - Deliberately NOT ported (they would change live pages): the 301 `/wedding-event-videography/` -> elegantphotostudio.in, the 301 `/services/tvc-production/` -> ad-film-production,
   and the branch's older video-editing / explainer retargets (this source already has newer versions). All live prices unchanged.
 - Build + prerender verified (49 routes). Deploy still needs the usual backup first and an explicit "deploy".
+
+## Deployed 2026-12-11 (from a cloud Claude session, not the local machine)
+- Source: branch `sync-live-source-2026-12-10` at commit fd435d5 (adds the 10 Dec audit speed fix: Unsplash hero width cap + srcSet,
+  no `loading=lazy` on above-the-fold heroes, `fetchPriority=high`). Merged into `main` after the deploy.
+- Backup taken first: `ytwc_live_backup_20261211_052246.zip` (135 entries incl. the old `static/js/main.f5d5ea64.js` and `static/css/main.3afb41a2.css`
+  needed for a rollback). It lives in the cloud session scratchpad, not in git; if it is lost, redeploy from a `git checkout` of the previous `main` commit.
+- Deployed zip: 141 entries, built with `npm run build` + `npm run prerender` (49 routes). Live bundle is now `main.5de593fb.js`.
+- Verified live: the 3 live-streaming pages return 200 with the new titles; home, /pricing and corporate-film still show their prices;
+  digital-marketing, branding-design and product-photography show the retargeted titles; tvc-production, video-editing-services and
+  wedding-event-videography still return 200 (no redirects added); www -> non-www 301 works; sitemap has 49 URLs; /api/contact.php still exists.
+- `npm run indexnow` submitted 49 URLs (HTTP 200). Still manual: Google Search Console "Request indexing" for the 3 live-streaming pages,
+  Google Business Profile services, and links back from elegantphotostudio.in and photostudios.in.
+- Audit follow-ups not fixable in code: GA4 `close_convert_lead` vs `form_submit` may double count (check the GA4 key-event setup);
+  /careers produced 18 of 34 key events (job applications, not client leads).
+
+### How to deploy from a cloud session (no local machine needed)
+1. Build + prerender in the session, back up the live site (curl every path in `build/` plus the old hashed JS/CSS found in the live home HTML; add
+   `public/.htaccess` and `public/api/contact.php`), zip it.
+2. Zip `build/*` (index.html at the zip root, `.htaccess` included) as `ytwc_site_<timestamp>.zip`.
+3. Hostinger connector: `hosting_files_generate-upload-url` (username `u209152110`, domain `ytwc.in`), upload the zip to `public_html` with TUS
+   (POST then PATCH, headers X-Auth and X-Auth-Rest), then `hosting_websites_deploy-static-site-archive` (archive_path = the zip name) and poll
+   `hosting_jobs_status`. Deploy overwrites the site: get an explicit "deploy" first.
+4. Verify live, run `npm run indexnow`, update this file, merge to `main`.
