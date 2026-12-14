@@ -13,12 +13,16 @@ const API = "/api";
 
 const roles = [
   { title: "Video Editor", type: "Full-time · Gurgaon", desc: "Cut story-first corporate and ad films with strong pacing and grade." },
-  { title: "Cameraman/Cinematographer", type: "Full-time · Gurgaon", desc: "Shoot corporate, industrial and ad films across NCR — camera, lighting and framing, on location and in our studio." },
-  { title: "Social Media Manager", type: "Full-time · Gurgaon", desc: "Plan content calendars, run brand social accounts and report on growth and engagement." },
+  { title: "Cameraman/Photographer", type: "Full-time · Gurgaon", desc: "Shoot corporate, industrial and product photography plus video shoots across NCR. Handle camera, lighting and framing on location and in our studio." },
+  { title: "Social Media Executive", type: "Full-time · Gurgaon", desc: "Create and schedule posts and reels, manage brand social accounts day to day and track engagement." },
   { title: "Performance Marketer", type: "Full-time · Gurgaon", desc: "Run Meta & Google campaigns with a focus on measurable ROI." },
   { title: "Camera Assistant", type: "Full-time · Gurgaon", desc: "Support the camera crew on shoots — set up cameras, lenses, lighting and batteries, and keep the kit organised." },
   { title: "Office Assistant", type: "Full-time · Gurgaon", desc: "Keep the studio office running — front desk, coordination, documents and day-to-day support for the team." },
+  { title: "Cameraman/Cinematographer", type: "Full-time · Gurgaon", desc: "Shoot corporate, industrial and ad films across NCR — camera, lighting and framing, on location and in our studio.", closed: true },
+  { title: "Social Media Manager", type: "Full-time · Gurgaon", desc: "Plan content calendars, run brand social accounts and report on growth and engagement.", closed: true },
 ];
+
+const openRoles = roles.filter((r) => !r.closed);
 
 const culture = [
   "Work with our own studio, gear and in-house crew — no rental delays.",
@@ -86,7 +90,7 @@ export default function Careers() {
   return (
     <>
       <Toaster theme="dark" position="top-center" richColors />
-      <Seo title="Careers at YTWC | Production & Marketing Jobs Gurgaon" description="Join YTWC — a production house and marketing agency in Gurgaon. Open roles for video editors, cameramen, camera assistants, social media managers, performance marketers and office assistants in Gurgaon." path="/careers" breadcrumbs={breadcrumbs} />
+      <Seo title="Careers at YTWC | Production & Marketing Jobs Gurgaon" description="Join YTWC — a production house and marketing agency in Gurgaon. Open roles for video editors, cameramen and photographers, camera assistants, social media executives, performance marketers and office assistants in Gurgaon." path="/careers" breadcrumbs={breadcrumbs} />
       <div className="h-20" />
       <PageBreadcrumb items={breadcrumbs} />
 
@@ -108,10 +112,14 @@ export default function Careers() {
           <h2 className="font-serif text-3xl sm:text-4xl text-white mt-16 mb-8">Open Roles</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {roles.map((r) => (
-              <div key={r.title} className="bg-[#111111] border border-white/10 p-8 hover:border-gold/40 transition-colors">
-                <h3 className="font-sans text-lg font-medium text-white">{r.title}</h3>
-                <p className="text-xs uppercase tracking-wider text-gold mt-1 mb-4">{r.type}</p>
+              <div key={r.title} className={`bg-[#111111] border border-white/10 p-8 transition-colors ${r.closed ? "opacity-60" : "hover:border-gold/40"}`}>
+                <div className="flex items-start justify-between gap-3">
+                  <h3 className="font-sans text-lg font-medium text-white">{r.title}</h3>
+                  {r.closed && <span className="shrink-0 text-[10px] uppercase tracking-widest border border-white/30 text-white/70 px-2 py-1">Closed</span>}
+                </div>
+                <p className={`text-xs uppercase tracking-wider mt-1 mb-4 ${r.closed ? "text-white/50" : "text-gold"}`}>{r.type}</p>
                 <p className="text-sm text-white/60 leading-relaxed">{r.desc}</p>
+                {r.closed && <p className="text-sm text-white/80 mt-4">This position is closed for now. We'll post here when it opens again.</p>}
               </div>
             ))}
           </div>
@@ -131,7 +139,7 @@ export default function Careers() {
                 <Select value={form.role} onValueChange={(v) => update("role", v)}>
                   <SelectTrigger data-testid="careers-role" className={`${inputCls} h-auto rounded-none`}><SelectValue placeholder="Role you're applying for" /></SelectTrigger>
                   <SelectContent className="bg-[#111111] border-white/15 text-white">
-                    {roles.map((r) => (<SelectItem key={r.title} value={r.title} className="focus:bg-gold focus:text-black">{r.title}</SelectItem>))}
+                    {openRoles.map((r) => (<SelectItem key={r.title} value={r.title} className="focus:bg-gold focus:text-black">{r.title}</SelectItem>))}
                   </SelectContent>
                 </Select>
                 <div>
