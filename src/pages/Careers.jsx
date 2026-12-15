@@ -13,8 +13,8 @@ const API = "/api";
 
 const roles = [
   { title: "Video Editor", type: "Full-time · Gurgaon", desc: "Cut story-first corporate and ad films with strong pacing and grade." },
-  { title: "Cameraman/Cinematographer", type: "Full-time · Gurgaon", desc: "Shoot corporate, industrial and ad films across NCR — camera, lighting and framing, on location and in our studio." },
-  { title: "Social Media Manager", type: "Full-time · Gurgaon", desc: "Plan content calendars, run brand social accounts and report on growth and engagement." },
+  { title: "Cameraman/Photographer", type: "Full-time · Gurgaon", desc: "Shoot corporate, industrial and product photography plus video shoots across NCR. Handle camera, lighting and framing on location and in our studio." },
+  { title: "Social Media Executive", type: "Full-time · Gurgaon", desc: "Create and schedule posts and reels, manage brand social accounts day to day and track engagement." },
   { title: "Performance Marketer", type: "Full-time · Gurgaon", desc: "Run Meta & Google campaigns with a focus on measurable ROI." },
   { title: "Camera Assistant", type: "Full-time · Gurgaon", desc: "Support the camera crew on shoots — set up cameras, lenses, lighting and batteries, and keep the kit organised." },
   { title: "Office Assistant", type: "Full-time · Gurgaon", desc: "Keep the studio office running — front desk, coordination, documents and day-to-day support for the team." },
@@ -86,7 +86,7 @@ export default function Careers() {
   return (
     <>
       <Toaster theme="dark" position="top-center" richColors />
-      <Seo title="Careers at YTWC | Production & Marketing Jobs Gurgaon" description="Join YTWC — a production house and marketing agency in Gurgaon. Open roles for video editors, cameramen, camera assistants, social media managers, performance marketers and office assistants in Gurgaon." path="/careers" breadcrumbs={breadcrumbs} />
+      <Seo title="Careers at YTWC | Production & Marketing Jobs Gurgaon" description="Join YTWC — a production house and marketing agency in Gurgaon. Open roles for video editors, cameramen and photographers, camera assistants, social media executives, performance marketers and office assistants in Gurgaon." path="/careers" breadcrumbs={breadcrumbs} />
       <div className="h-20" />
       <PageBreadcrumb items={breadcrumbs} />
 

@@ -120,7 +120,14 @@ rotate the Hostinger API token that was pasted in chat on 2026-09-15.
   `hosting_websites_deploy-static-site-archive`. Verified live: 3 live-streaming pages, home, /pricing, corporate-film, /contact, /blog return 200 with
   titles and prices unchanged, 404 page works, sitemap 49 URLs, `.map` blocked (403), www -> non-www 301. IndexNow not re-run (no content change).
   To check in 24-48 h: GA4 Pages and screens shows pages beyond the entry page, and no doubled page_view counts.
-- Local backups now: `20261211_114332` and `20261211_132449` (folder + zip each).
+- **Deployed 2026-12-15 (local machine): careers page role renames.** The owner supplied a prebuilt zip (`ytwc_site_careers_rename_2026-12-15.zip`, 85 entries,
+  49 routes); live bundle is now `main.c2cc96cf.js`. Pre-deploy diff against the 12-11 build: only `/careers/` content and the JS bundle changed
+  (Cameraman/Cinematographer -> Cameraman/Photographer, Social Media Manager -> Social Media Executive, new role descriptions and meta description);
+  config files, sitemap and every other page were identical. Backup first: `ytwc_live_backup_20261215_143329.zip` (local, git-ignored; contains the
+  previous bundle `main.4df30e41.js`, so it can roll this deploy back). Verified live: all key pages 200, prices unchanged, sitemap 49, contact.php present,
+  `.map` blocked, live text files identical to the zip. IndexNow not re-run. Source updated in `src/pages/Careers.jsx`; a rebuild from the repo
+  reproduces the deployed files exactly (same bundle hash). Note: Hostinger's CDN serves 17 images slightly smaller than the zip's copies (pre-existing, harmless).
+- Local backups now: `20261211_114332`, `20261211_132449`, `20261215_143329` (folder + zip each).
 - Audit follow-ups not fixable in code: GA4 `close_convert_lead` vs `form_submit` may double count (check the GA4 key-event setup);
   /careers produced 18 of 34 key events (job applications, not client leads).
 
