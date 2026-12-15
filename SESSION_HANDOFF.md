@@ -127,7 +127,17 @@ rotate the Hostinger API token that was pasted in chat on 2026-09-15.
   previous bundle `main.4df30e41.js`, so it can roll this deploy back). Verified live: all key pages 200, prices unchanged, sitemap 49, contact.php present,
   `.map` blocked, live text files identical to the zip. IndexNow not re-run. Source updated in `src/pages/Careers.jsx`; a rebuild from the repo
   reproduces the deployed files exactly (same bundle hash). Note: Hostinger's CDN serves 17 images slightly smaller than the zip's copies (pre-existing, harmless).
-- Local backups now: `20261211_114332`, `20261211_132449`, `20261215_143329` (folder + zip each).
+- **Deployed 2026-12-15 (second deploy, local machine): Careers page now uses the Google application form.** The on-page Apply form (name/email/phone/role/
+  resume upload/honeypot) and the "Prefer email? connect@ytwc.in" line were removed from `src/pages/Careers.jsx`; the page shows an "Apply via our job
+  application form" button to `https://forms.gle/6HF7VGxiwYF3FWoCA` (new tab). Click fires GTM event `careers_form_click` (NOT `job_application`, which meant a real
+  on-site submission; no GTM trigger exists for the new event yet). `/api/contact.php` still supports careers multipart uploads but nothing calls it for careers.
+  Applications now arrive via the Google Form's own notification settings (owner to confirm the right inbox). Live bundle `main.1e444c0b.js`, CSS `main.8733e1e3.css`.
+  Backup first: `ytwc_live_backup_20261215_145355.zip` (local, git-ignored; contains the previous bundle `main.c2cc96cf.js` and CSS `main.fc5bd30a.css`, so it can roll this
+  deploy back; note PowerShell `Compress-Archive` writes backslash paths in zips, Hostinger still extracts them). Deploy zip `ytwc_site_careers_form_20261215_145524.zip`
+  (84 entries, forward-slash paths, built with .NET ZipArchive; 49 routes). Verified live: all key pages 200, prices and nav unchanged, sitemap 49, contact.php present,
+  `.map` blocked, every live text file identical to the build. Only `/careers/` content changed versus the earlier build. IndexNow not re-run.
+  Gotcha: running `npm run build` again clears `build/` (CRA), so always re-run `npm run prerender` after the last build before zipping.
+- Local backups now: `20261211_114332`, `20261211_132449`, `20261215_143329`, `20261215_145355` (folder + zip each).
 - Audit follow-ups not fixable in code: GA4 `close_convert_lead` vs `form_submit` may double count (check the GA4 key-event setup);
   /careers produced 18 of 34 key events (job applications, not client leads).
 
