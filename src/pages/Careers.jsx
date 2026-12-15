@@ -1,15 +1,12 @@
 import AddressLink from "@/components/AddressLink";
-import { useEffect, useRef, useState } from "react";
-import axios from "axios";
-import { MapPin, Clock, Sparkles } from "lucide-react";
-import { toast, Toaster } from "sonner";
+import { MapPin, Clock, Sparkles, ExternalLink } from "lucide-react";
 import Link from "@/components/Link";
 import PageBreadcrumb from "../components/PageBreadcrumb";
 import Seo from "../components/Seo";
 import { track } from "../lib/track";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../components/ui/select";
 
-const API = "/api";
+// Applications are collected in a Google Form (resume upload included).
+const APPLICATION_FORM_URL = "https://forms.gle/6HF7VGxiwYF3FWoCA";
 
 const roles = [
   { title: "Video Editor", type: "Full-time · Gurgaon", desc: "Cut story-first corporate and ad films with strong pacing and grade." },
@@ -28,64 +25,9 @@ const culture = [
 
 export default function Careers() {
   const breadcrumbs = [{ label: "Home", to: "/" }, { label: "Careers" }];
-  const [form, setForm] = useState({ name: "", email: "", phone: "", role: "", message: "" });
-  const [loading, setLoading] = useState(false);
-  const [resume, setResume] = useState(null);
-  const [trap, setTrap] = useState("");
-  const mountedAt = useRef(0);
-  useEffect(() => { mountedAt.current = Date.now(); }, []);
-  const [fileKey, setFileKey] = useState(0);
-  const update = (k, v) => setForm((f) => ({ ...f, [k]: v }));
-
-  const submit = async (e) => {
-    e.preventDefault();
-    if (!form.name || !form.email || !form.phone) {
-      toast.error("Please fill in your name, email and phone.");
-      return;
-    }
-    if (!resume) {
-      toast.error("Please attach your resume (PDF, DOC or DOCX).");
-      return;
-    }
-    const ext = resume.name.split(".").pop().toLowerCase();
-    if (!["pdf", "doc", "docx"].includes(ext)) {
-      toast.error("Your resume must be a PDF, DOC or DOCX file.");
-      return;
-    }
-    if (resume.size > 5 * 1024 * 1024) {
-      toast.error("Your resume is larger than 5 MB. Please attach a smaller file.");
-      return;
-    }
-    setLoading(true);
-    try {
-      const body = new FormData();
-      body.append("name", form.name);
-      body.append("email", form.email);
-      body.append("phone", form.phone);
-      body.append("company", "");
-      body.append("service", `Careers: ${form.role || "General"}`);
-      body.append("message", form.message || "Job application");
-      body.append("resume", resume);
-      body.append("website_url", trap);
-      body.append("elapsed_ms", String(Date.now() - mountedAt.current));
-      await axios.post(`${API}/contact.php`, body);
-      track("job_application", { role: form.role || "General" });
-      toast.success("Application received! Our team will be in touch.");
-      setForm({ name: "", email: "", phone: "", role: "", message: "" });
-      setResume(null);
-      setFileKey((k) => k + 1);
-    } catch {
-      toast.error("Something went wrong. Please try again or email connect@ytwc.in.");
-    } finally {
-      setLoading(false);
-    }
-  };
-
-  const inputCls = "w-full bg-[#0A0A0A] border border-white/15 px-4 py-3.5 text-white placeholder:text-white/30 focus:border-gold focus:outline-none transition-colors";
 
   return (
     <>
-      <Toaster theme="dark" position="top-center" richColors />
       <Seo title="Careers at YTWC | Production & Marketing Jobs Gurgaon" description="Join YTWC — a production house and marketing agency in Gurgaon. Open roles for video editors, cameramen and photographers, camera assistants, social media executives, performance marketers and office assistants in Gurgaon." path="/careers" breadcrumbs={breadcrumbs} />
       <div className="h-20" />
       <PageBreadcrumb items={breadcrumbs} />
@@ -119,44 +61,25 @@ export default function Careers() {
           <div className="grid lg:grid-cols-2 gap-12 mt-16">
             <div>
               <h2 className="font-serif text-3xl sm:text-4xl text-white mb-6">Apply Now</h2>
-              <form onSubmit={submit} data-testid="careers-form" className="space-y-5">
-                <div aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, overflow: "hidden" }}>
-                  <label>Leave this field empty<input type="text" name="website_url" tabIndex={-1} autoComplete="off" value={trap} onChange={(e) => setTrap(e.target.value)} /></label>
-                </div>
-                <input data-testid="careers-name" className={inputCls} placeholder="Full name *" value={form.name} onChange={(e) => update("name", e.target.value)} />
-                <div className="grid sm:grid-cols-2 gap-5">
-                  <input data-testid="careers-email" type="email" className={inputCls} placeholder="Email *" value={form.email} onChange={(e) => update("email", e.target.value)} />
-                  <input data-testid="careers-phone" className={inputCls} placeholder="Phone *" value={form.phone} onChange={(e) => update("phone", e.target.value)} />
-                </div>
-                <Select value={form.role} onValueChange={(v) => update("role", v)}>
-                  <SelectTrigger data-testid="careers-role" className={`${inputCls} h-auto rounded-none`}><SelectValue placeholder="Role you're applying for" /></SelectTrigger>
-                  <SelectContent className="bg-[#111111] border-white/15 text-white">
-                    {roles.map((r) => (<SelectItem key={r.title} value={r.title} className="focus:bg-gold focus:text-black">{r.title}</SelectItem>))}
-                  </SelectContent>
-                </Select>
-                <div>
-                  <label htmlFor="careers-resume" className="block text-xs uppercase tracking-wider text-white/50 mb-2">Resume * <span className="normal-case tracking-normal text-white/30">(PDF, DOC or DOCX, up to 5 MB)</span></label>
-                  <input
-                    key={fileKey}
-                    id="careers-resume"
-                    data-testid="careers-resume"
-                    type="file"
-                    required
-                    accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
-                    onChange={(e) => setResume(e.target.files?.[0] || null)}
-                    className="block w-full text-sm text-white/70 file:mr-4 file:border-0 file:bg-gold file:text-black file:font-semibold file:uppercase file:tracking-widest file:text-xs file:px-5 file:py-3 file:cursor-pointer bg-[#0A0A0A] border border-white/15 focus:border-gold focus:outline-none"
-                  />
-                </div>
-                <textarea data-testid="careers-message" rows={4} className={inputCls} placeholder="Portfolio link & a line about you" value={form.message} onChange={(e) => update("message", e.target.value)} />
-                <button type="submit" disabled={loading} data-testid="careers-submit" className="w-full bg-gold text-black font-semibold px-8 py-4 uppercase tracking-widest text-sm hover:bg-gold-hover transition-colors disabled:opacity-60">{loading ? "Sending…" : "Submit Application"}</button>
-                <p className="text-xs text-white/40 text-center">
-                  By submitting this form, you agree to our{" "}
+              <div className="bg-[#111111] border border-white/10 p-8 space-y-5" data-testid="careers-apply">
+                <p className="text-white/70 leading-relaxed">Fill in our short job application form and attach your resume and portfolio. Our team reviews every application and will be in touch if there is a fit.</p>
+                <a
+                  href={APPLICATION_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => track("careers_form_click")}
+                  data-testid="careers-apply-link"
+                  className="inline-flex w-full items-center justify-center gap-2 bg-gold text-black font-semibold px-8 py-4 uppercase tracking-widest text-sm hover:bg-gold-hover transition-colors"
+                >
+                  Apply via our job application form <ExternalLink className="w-4 h-4" />
+                </a>
+                <p className="text-xs text-white/40">
+                  By applying, you agree to our{" "}
                   <Link to="/privacy-policy" className="text-gold hover:underline">Privacy Policy</Link>.
                 </p>
-              </form>
+              </div>
             </div>
             <div className="bg-[#111111] border border-white/10 p-8 space-y-5 h-fit">
-              <p className="text-white/70 leading-relaxed">Prefer email? Send your CV and portfolio to <a href="mailto:connect@ytwc.in" className="text-gold hover:underline">connect@ytwc.in</a>.</p>
               <p className="flex items-start gap-3 text-white/80"><MapPin className="w-5 h-5 text-gold mt-1 shrink-0" /><AddressLink /></p>
               <p className="flex items-start gap-3 text-white/80"><Clock className="w-5 h-5 text-gold mt-1 shrink-0" />Mon – Sat · 10:00 AM – 7:00 PM</p>
             </div>
